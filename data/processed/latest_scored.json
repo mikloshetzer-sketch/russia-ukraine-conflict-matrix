@@ -1,10 +1,10 @@
 {
-  "created_at": "2026-12-16T01:38:27.036234",
-  "article_count": 108,
-  "total_score": -360,
+  "created_at": "2026-12-16T16:21:00.530289",
+  "article_count": 118,
+  "total_score": -387,
   "assessment": "strong escalation",
-  "escalation_articles": 86,
-  "deescalation_articles": 9,
+  "escalation_articles": 98,
+  "deescalation_articles": 7,
   "neutral_articles": 13,
   "articles": [
     {
@@ -55,6 +55,64 @@
         },
         {
           "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWZyaTRMeEppQ1Zud2dEY0xLN3paU3k3dFYzemRPRWRZVmJHOUpaTFVIRjhjQm1BeG5veHhKT1lNZWEwNWVXQ2JWakJSWWpfd0Fld0FyZmlubW5jc3d3UXc4aTZiUmQyRGhoTU5oTmRicF9oQ3Y5YzJkbVFzUEllSjVpdnlMMENfUS0wb3J4UWhhUkU?oc=5",
+      "published": "Thu, 10 Dec 2026 14:02:34 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -4,
+      "matched_keywords": [
+        {
+          "keyword": "advance",
+          "value": -2,
+          "category": "escalation"
+        },
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - WSB-TV",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFNKWW5HSFJFdXlLdGNoR1NXeHNVaVViWjdESDdRYTNOeDY1NjNaaWJrYi15Uy1QNDRpUUg2RkJlc0dxU2xWOEN4UkJTdEcxeFRQeTNLQy1jdkNRREJ4UkowYnhKWjRxc2JQQ0czWHkwWTZXNjdjYzlPWkgxMW9KVHpGNNIBlwFBVV95cUxQTXd2ZS00RjZPVUxnUHotRkpsSWRLSmhHQVQyVkVJbC1hRXU2T0N2WDVRUmJZVmU5eFlqb2QtUHM5a2Jmc2FyZ0Rwa1kxTllOcHgycXY5c3IwbEpLS3ZJT2RnenMwdmh6Y1pSS2VqeWIyUGFCZDZJR05Hb1BMZVU1ZlNQQ0FwZGVVeVNVdlY1S3hFa2tFSU5N?oc=5",
+      "published": "Wed, 09 Dec 2026 18:20:55 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -6,
+      "matched_keywords": [
+        {
+          "keyword": "advance",
+          "value": -2,
+          "category": "escalation"
+        },
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "russian",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukrainian",
           "value": -1,
           "category": "ukraine_context"
         }
@@ -113,36 +171,45 @@
       "matched_keywords": []
     },
     {
-      "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - WSB-TV",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFNKWW5HSFJFdXlLdGNoR1NXeHNVaVViWjdESDdRYTNOeDY1NjNaaWJrYi15Uy1QNDRpUUg2RkJlc0dxU2xWOEN4UkJTdEcxeFRQeTNLQy1jdkNRREJ4UkowYnhKWjRxc2JQQ0czWHkwWTZXNjdjYzlPWkgxMW9KVHpGNNIBlwFBVV95cUxQTXd2ZS00RjZPVUxnUHotRkpsSWRLSmhHQVQyVkVJbC1hRXU2T0N2WDVRUmJZVmU5eFlqb2QtUHM5a2Jmc2FyZ0Rwa1kxTllOcHgycXY5c3IwbEpLS3ZJT2RnenMwdmh6Y1pSS2VqeWIyUGFCZDZJR05Hb1BMZVU1ZlNQQ0FwZGVVeVNVdlY1S3hFa2tFSU5N?oc=5",
-      "published": "Wed, 09 Dec 2026 18:20:55 GMT",
+      "title": "What does Putin want from NATO? A pullback from Eastern Europe and no Ukraine in the alliance - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2drMUkyS3dQVzBqUUk4dE1KVXhiWDVwdm9CMnBrV1hJMTl5eExQbWdaX3dfMnQ3V29EeXlfUWV4NURIWXo5Q2xEVGFRS0tSWVVmR1BTZ3FSVkFjLUlpMVI2VXlOZXlPVlQyUl9CWmtuU2RPSVhaN0dBeS1iNHIwNS16enlld1lUelJ3U2xVNjRHY3NHa1c3bjgtTDZDbUNpU2pRLV9FQXlwbGptOHdKNkRIc3RHdw?oc=5",
+      "published": "Sun, 13 Dec 2026 15:35:52 GMT",
       "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -6,
+      "score": -2,
       "matched_keywords": [
-        {
-          "keyword": "advance",
-          "value": -2,
-          "category": "escalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
-          "value": -1,
-          "category": "russia_context"
-        },
         {
           "keyword": "putin",
           "value": -1,
           "category": "russia_context"
         },
         {
-          "keyword": "ukrainian",
+          "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap - reflector.com",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOEt1UHhSemdZMjJNR3cxNWZCbkhJWUotc2l0T0dxNElNUTI0bVBwcF9tYjZsMTNFWlZXSVNqRnRqMG05OGpJRUZlRzByUW1Yd3h1M003ZXA4clhFLU81ZldTUVJYUGJRNFVqSFVHNGtaQ0NUZFZKZXMxWVlPUzA5OHBfeTJ1WFI4QUJxTU5EWDVfdlhiVFBvNGIyNk9Ja09vczJmbmRXeGFNMmEwalV5TURUQnRGbFZnR0FhM2szQ2oxMTFrSGVneEtoczNTWHYyT0xuY2VHUjlPaW1fNHlyTFl3UnhIeGtzdjFhTmVB?oc=5",
+      "published": "Tue, 15 Dec 2026 11:20:39 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -3,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
         }
       ]
     },
@@ -171,17 +238,9 @@
       ]
     },
     {
-      "title": "North Atlantic Treaty Organization - Military Alliance, Post-Cold War, Global Security - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY25GTllSNjBjOTlEeWpaMTI1Wk9VZENGN21JWk5KdWV0bndkUjhWWjY3am45VWVENGNwb09oaXRlTnJRN1d0bno1QnlFOVVRTmdXZGxwZHdkeDFjaEJjQ29UN2djTU9fb21LTEU4UVNxcGoxQi1sRzNpRE5Sa2VkMncwUkNYMG5mclI2ckxoRHU2THRwaFJVSzdRVXhjUQ?oc=5",
-      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": 0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Opinion | Who is winning in the EU-Russia ‘energy divorce’? China - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1N4SlM3bk1ZaWtkdE1kd0hsa2ZuUGJkYVZuQ2VvWGJVOFJVMWxhV3dQSjFBeVNZVDFtbno0U0tIMHdwUy1sblowUlVRODBSMmlnTDVXNC1ObGNOdWVEOHZKaFRMaXc2T2cxUEZweW94d3d2NThqSk5ZckR5aHQtRFB3SnA5LU5KOW5ZTVBsQ0p1Njl6TUtZWjIyelE3LU8wWU1N0gGjAUFVX3lxTFB1LU9hUndPTXl3aU5fbzVpeHF0MmtfMkVYTkJnOGJfclNzQmUybWtvSW5GeFJ5UDhGeDIwdFprMmtiYXZGdEVpQnRGQU5CcFBaQjNkSlFEMl9abWV5M053ZUVkcUJfV25XSTctbDhJWmdQOG5qV3l4MFk1S0t3QXZrdzBEaHhMSERjZnVwbzB1X254TktSTUowbUkyNmVpYWI3SEU?oc=5",
-      "published": "Thu, 10 Dec 2026 12:30:07 GMT",
+      "title": "Bound for war: the Southeast Asians fighting and dying for Russia - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS04zRmJEZkJqWnB3SWEwdjl5Zm50UVRNTDFHMWN5WU85Wl9xVGlTUVhoeUpsOTE1QlNtb2V6VTBGLUpZbUhveEFOcDFmVmE0WUtSdzc0aE9pS0kxZk1tS0hiQ3RYQTZsdERSNFFJZXhVTU10V1E3VU5tLVB0WGwtRGs5M2RhbEt3emRrVXdybGpIRXhjQ3VBbWRUUXF4YzdFM0NRbtIBpAFBVV95cUxNeElvczQ5VFcxUjFiVlRlSDBxdHRSOTVISldxdF96cGFLMG9FZGpsUmxmUjE3S2E3N3NMTXZLUi1hMnZDRGxGSndDZzNyTnJkMF9fcXlybHc4QUZSQkJ1ZTZCNFRtcE5PcGNRdzRwREo1UUFTY2pySkt1dXFORHFpRms1S3VCaW1HSnZSVU9oeWFaRWtiV0ROWWJ2QU1IUkN2elNDYw?oc=5",
+      "published": "Sat, 12 Dec 2026 00:00:13 GMT",
       "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -1,
       "matched_keywords": [
@@ -193,9 +252,74 @@
       ]
     },
     {
-      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 - The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc3B3NzlucjlFcGlvT3U4VEttRXVsUnphQUhnOXNocnNlNVB4aWlpZnVzN0FMbk9NUzBLeEFnQjNQbEZBOFM2eFVZd2JZY1N3TmtfVWZaTDBlR2FPcWRtalNUdE5kdnc0MFp0WEw5OUh3VEdZb0lQOEtHdEg2RUNHdjlvSWUzTUJGbEtDdXYxNzduV1EwOGZHYTZnSy1mQ2RUbXFBeDlqZ1V6Ny1JUGRLWFZxNW1IYlVpZ3JkcDNkVDB4UC1qYVJkd1o4dUdrZ1NULTl6VXB4Z3h0NS1SZnc1cXlmWQ?oc=5",
-      "published": "Wed, 09 Dec 2026 15:43:00 GMT",
+      "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it. - The Japan Times",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0QzRWtTZjFIQzFacHBWTXo4UFVqeUlhR0pOMzE0NGx4RF9wd3p0WjZQc2VjR3JBRThVc1ZNcHZjbXFNU0xfX19yZkE5alNCdEx3Q3RBX1MyazJrcDJ6dzIwdlVVc3JOdjYtYXRJOEFqblRVOGlJUXluN1RSWVZHd3ZFanZhajd4?oc=5",
+      "published": "Sun, 13 Dec 2026 08:47:00 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Putin’s “grand mastery” of failure - New Eastern Europe",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hQ3EtVXdaaEVFQk5HZFlXTl9seWlnU0RCOUpzeHBabzlXRGpQbzZDaEpsUDJReS1NU1FENEhSZHIxQ0ZmUFhuV3pMV1Nsc01Tdm94WmVBYjhTNjBqX0dWWVc0ZlpQejhzckdzRjJvVHlRYkNHeXRDVXZ2OA?oc=5",
+      "published": "Wed, 16 Dec 2026 13:47:29 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -1,
+      "matched_keywords": [
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        }
+      ]
+    },
+    {
+      "title": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange - East Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajVIdkhmNjdIZjZJSUloVld2ZG56a3MxdUYydjFmRVRUdlUxQ1ktSUNwb3ZoMWhja0RyRDVNQmJ6cjVSdno0ZlVEUFlfUXB6Q0ZsRzM3UUVCQUlOMDJwRW5Rc1dIUUE3UkFabU5wSmtzQmwybEdDRGg1UUd0RUJGblVzeHZQOHhPSWRkSGpiVQ?oc=5",
+      "published": "Wed, 16 Dec 2026 12:31:34 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -3,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "Lessons in obedience - New Eastern Europe",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90c3dVaTFlV1pZZmtodlZNMUY5THUtZWd5OHRQV2hESlN3d3BVT3p6VS1yVEEzS2JvMmFZcE9NaWJSSnExeUUwTVZrSVEtcWwyRGJOSGMzY3laT1V2V2luMENFcjhCMEtwSDcwVw?oc=5",
+      "published": "Fri, 11 Dec 2026 15:08:06 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTI2VzE5U2o1OHNVX2YzS09GRmJqZ2pRcTAxOUU2WFJJdVNCRktDRUw5WEZXWHpDVnlQYXA5Q1ZMUjhOQWs3Qzd6eVQ3OGR0WkdnVmpXOGRhWWRxWkNUTXREZy1uX1phS0tZN3QwOExZYVlzWEVUd2xWaS1zd0R5eXFwbnJQd3E1VVZPWjVrNA?oc=5",
+      "published": "Wed, 09 Dec 2026 17:08:03 GMT",
       "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -3,
       "matched_keywords": [
@@ -215,6 +339,14 @@
           "category": "ukraine_context"
         }
       ]
+    },
+    {
+      "title": "North Atlantic Treaty Organization - Military Alliance, Post-Cold War, Global Security - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY25GTllSNjBjOTlEeWpaMTI1Wk9VZENGN21JWk5KdWV0bndkUjhWWjY3am45VWVENGNwb09oaXRlTnJRN1d0bno1QnlFOVVRTmdXZGxwZHdkeDFjaEJjQ29UN2djTU9fb21LTEU4UVNxcGoxQi1sRzNpRE5Sa2VkMncwUkNYMG5mclI2ckxoRHU2THRwaFJVSzdRVXhjUQ?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": 0,
+      "matched_keywords": []
     },
     {
       "title": "Hundreds of prisoners of war exchanged by Russia and Ukraine - www.eastkilbridetoday.co.uk",
@@ -241,21 +373,64 @@
       ]
     },
     {
-      "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it. - The Japan Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0QzRWtTZjFIQzFacHBWTXo4UFVqeUlhR0pOMzE0NGx4RF9wd3p0WjZQc2VjR3JBRThVc1ZNcHZjbXFNU0xfX19yZkE5alNCdEx3Q3RBX1MyazJrcDJ6dzIwdlVVc3JOdjYtYXRJOEFqblRVOGlJUXluN1RSWVZHd3ZFanZhajd4?oc=5",
-      "published": "Sun, 13 Dec 2026 08:47:00 GMT",
+      "title": "Russian drone strike burns a Sviatohirsk monastery church belonging to Moscow's patriarchate near a town Russia claimed but never captured - Euromaidan Press",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTWltTUhUckVicUMydnphUjN2Z242QTg2WDJUNHUxSjAxX2w2N2NtVVpaZDAyMVNheGwybmgyX2Vycl9PMmh0RHRrcHQ3RjF6WnBFNkhJeWNLaTlkRzVZMG5pamV0UFJRSVhOZVl5d2hER0NiRDZ1ZzdFU3hwSXVSQzNvNkpVLVR3dWRGT0NPTUtGREF5N3dnOFdVd3lLREdJU2dicjZDVHpjZTM0d1d4SjRJYXFlWVhhQ2tzamdhaVdqSHNfQmpMUl9lTUZKcURUUHpTQTcyYjhNTW9FZ0QxY0dTYnIyRHA0YXR1R2ptY2pCWmVOQWFndmNaY0tmLUtqRDhVWXZKZ0Y?oc=5",
+      "published": "Sun, 13 Dec 2026 13:24:00 GMT",
       "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
+      "score": -8,
       "matched_keywords": [
         {
-          "keyword": "putin",
+          "keyword": "drone",
+          "value": -2,
+          "category": "escalation"
+        },
+        {
+          "keyword": "strike",
+          "value": -3,
+          "category": "escalation"
+        },
+        {
+          "keyword": "russia",
           "value": -1,
           "category": "russia_context"
         },
         {
+          "keyword": "russian",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "moscow",
+          "value": -1,
+          "category": "russia_context"
+        }
+      ]
+    },
+    {
+      "title": "Boiling Over in Ukraine - The American Conservative",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HNUNXUDdsSzNoQWtFR2RXNi1VQlNLRmNfTGt3Tjgxc0ZlRnRqYnZOcG5pMEZZU3VsV3NVU1lnQjVMWHdfRGZVX3BqYVJBOHF0dzByZm4wTVk1QWZrNUg0Zl9OZEdFN0Z1UzBseUt0SC15QQ?oc=5",
+      "published": "Wed, 16 Dec 2026 05:03:00 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -1,
+      "matched_keywords": [
+        {
           "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Opinion | Who is winning in the EU-Russia ‘energy divorce’? China - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1N4SlM3bk1ZaWtkdE1kd0hsa2ZuUGJkYVZuQ2VvWGJVOFJVMWxhV3dQSjFBeVNZVDFtbno0U0tIMHdwUy1sblowUlVRODBSMmlnTDVXNC1ObGNOdWVEOHZKaFRMaXc2T2cxUEZweW94d3d2NThqSk5ZckR5aHQtRFB3SnA5LU5KOW5ZTVBsQ0p1Njl6TUtZWjIyelE3LU8wWU1N?oc=5",
+      "published": "Thu, 10 Dec 2026 12:30:07 GMT",
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -1,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
         }
       ]
     },
@@ -284,48 +459,6 @@
       ]
     },
     {
-      "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkpvb09vcERVZzZybXVVSHNQZG5ZN0t4QWRPSnVmU3JPdVk1Y19MSU1BZTBteVVtSndSMHZGMUhZMmJvaFJPS1VFX21DNk1UQkg3enVOYVhSS3A5ZG1VQVludUFLX1VVV0ota3FYMFVQc0lLckx4aWZROVJUcHFyX2FYSnE3VW5IWE0zTi12a1NpV1NLRlBsMUo0ckZFMTNPTGJYSTV1X2VEU1FP0gGyAUFVX3lxTE9qSG9DbDJsczVaZWxNOTNROHptVldYc254VlVUalhhU1RDVkt2OUNoTjhWN1dkQTdjbEpGUG9iMlVKdFRvcm02VmVBcE9CNVJyTnFmandiOU5jaUJ6czQyaUZ1azFLRkJaRTkydVZneHZ6V0VLQ0xpLXk5S2dCaEFFVDFvc19iRnBDMXlrQ3hYdFBsTnNuOXl4VHhaQXlDazYwZkF0TDAzZE9EWHc4ZHVBT1E?oc=5",
-      "published": "Wed, 09 Dec 2026 13:52:33 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -6,
-      "matched_keywords": [
-        {
-          "keyword": "advance",
-          "value": -2,
-          "category": "escalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukrainian",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Lessons in obedience - New Eastern Europe",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90c3dVaTFlV1pZZmtodlZNMUY5THUtZWd5OHRQV2hESlN3d3BVT3p6VS1yVEEzS2JvMmFZcE9NaWJSSnExeUUwTVZrSVEtcWwyRGJOSGMzY3laT1V2V2luMENFcjhCMEtwSDcwVw?oc=5",
-      "published": "Fri, 11 Dec 2026 15:08:06 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": 0,
-      "matched_keywords": []
-    },
-    {
       "title": "Putin Says Conquest of East Ukraine 'Inevitable' - BBC",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0V0UzN4YlptVkJrYzZQV1JfVXJLOXUySVRRd0VfV2o4Qnd6Z1FHbURQMzNCUnNfNnRLOVh6Q1hJek5vYjY2RWoyemNMb1JHMFhkNzF4a0hyaUlDTUZ0NnpHdzI4d2J2VVdrMlc3NktsUnVwZnZDTWNvRVhqRENzOTh1aFJTbWJReFM5MHF3dEVGZVFqX2t2QVBB?oc=5",
       "published": "Thu, 10 Dec 2026 18:59:55 GMT",
@@ -341,73 +474,6 @@
           "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap - Rocky Mount Telegram",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVmRtQjdkbEQtTjIyTEdYV3p0aTFWdWFTcmR1bnA0Z0ZqRE5NWjRxbnJqT2FobWpidm9FbFdTemo4NFZOZHVSNXJQZTVZRXJTRnliRk85OUJDd2MtN2NlZTNpbG82aHJqaEpHX09XbWhQUGtpVkNMajV6MVJlQTRBNVIzMlVDOWdoMUQ4NlROZ3lvd1NOMzlycnhib3RxNHViSnl3MlB3STVmbE5nZVp6alFiYW5kUzN0ZnlaMWwwTmI4cC12M2IxejQtSDRsRW9fc3VfM0VOQUNHTFhQV21SQjNUOHBzekN3OVlFMERuS3pET2VuN1RPMXNiSFNZMnhLb3dZM3h3d3c5dVBFT0Ztajk5SQ?oc=5",
-      "published": "Tue, 15 Dec 2026 16:31:31 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -3,
-      "matched_keywords": [
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "russia+ukraine",
-          "value": -1,
-          "category": "joint_conflict_context"
-        }
-      ]
-    },
-    {
-      "title": "Burnham to ‘unreservedly’ condemn invasion of Ukraine in meeting with Putin - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWS13VmFVdm9zLXNnTU5HZlNlaExLcTB6aFBvejlIeERRVUtFOUIwdGhnUG9JLTZUZ0pBRmJvWFJLd2dBa2lKY0FCWk9ROUl1anlfYjQtdUkxRzQySHh6Smk0VzVJcVltbTNELXlfTVRMNDBDOFotWTIzUmVrWXlDZkRlMzBqXzlNSnVDdTI4Q0FwU3ZXRWVPejNST1FTeTdXTTlmd1hhWUVVYmpvVVpqbFhldzVMYkh1X2dj?oc=5",
-      "published": "Mon, 14 Dec 2026 14:45:39 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
-      "matched_keywords": [
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Russia, Ukraine begin largest prisoner exchange of war - Inner East Review",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUk5DNVI0bFBQWVJyTW5QYzYtVUxkSkdZamNERGhzUHhya0xkbWZKMHNkajI1alpHcTVYZEZtX3BXYVl0am54ZlZYUVhkd1ZscDZqcUl1VGI2QXY1ejZKbERiSHV0YW16djhOZHEyUndWZDNYUDYtaTE2WExoQkdicjlyUmJKeHdvZHIzc0wxTC1zVlh0cTJTOEhZUVNaUktLQ2R0RUR3?oc=5",
-      "published": "Tue, 15 Dec 2026 20:31:52 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -3,
-      "matched_keywords": [
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "russia+ukraine",
-          "value": -1,
-          "category": "joint_conflict_context"
         }
       ]
     },
@@ -484,92 +550,6 @@
       ]
     },
     {
-      "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques - Yahoo News Australia",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHE4aFZrLUdCQmN0enItcXMtSVBweTBIcF9GUkR4cGJ1aENpM3AyekFveVRGLXZjT2JWWlJ3czk2Tl9xbm95TkNQeHNUTkoxc05ValpBblRvbHNMX0tiODNGYVhJelBjQ0VYX1lYU3VoTldoTlpjUWxSV09mOXMzRWxPb2tVbmVrZmc?oc=5",
-      "published": "Mon, 14 Dec 2026 16:49:14 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -7,
-      "matched_keywords": [
-        {
-          "keyword": "attack",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "attacks",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "ukrainian",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Donald Trump says Vladimir Putin has agreed to new year ceasefires - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNREYza0V0d2VLYjZYTXotX0RyeGdHNWpmYWEwNmd3WlZXNDYtbnNCa1diVmRXLU1DOG1VRkxmQURZZ1NVcnQwOWFMYXRkOG9ZeDVteHRiTkFIWUlLMVliVXNyTjkxNmJuLWt1cXNIeS1ELTNTS3hmeTNBdFZJVEtZZE1aeFdfaHNadmNSV2xpdjd6WFByZ29GcUQ1a3Z6NzRWVmUzakRTZUVEX080Y3hpaktnYmtEY2ZiZHRV?oc=5",
-      "published": "Fri, 11 Dec 2026 17:44:04 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": 3,
-      "matched_keywords": [
-        {
-          "keyword": "ceasefire",
-          "value": 4,
-          "category": "deescalation"
-        },
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        }
-      ]
-    },
-    {
-      "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - Nilepost",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUdkZWYyY1V4LU1LN2UwZzhFTFFrd3FSUUJydnpzRkFNMnZ0eVoweVRtS3lxUDBtY1BKal9qU2FNVEdQb09ZV0ZDcjFjRDRiaHZlU3prSmN3bWlwZmFBbExyYVVCa1ZRc0NLUlRDSWFHSnlaWTRGSEQ2TU94WEw4STc2M1djWkQzR19wZXRVSzVORVlWa0ZJQm5USUVteUR0cWJhem90dlFVMEd1aUHSAbYBQVVfeXFMTWF1OXJhNThQZmgwOXpfYk5RUjUtQVNNejBZbkdqVGNaUnNiYkY4SV9jazV6d3hFZmZLX3duYWtaRldvakFMZTNwTFBNTjVJSFZDLXNkMTBCbzY1LVZ5UmxrdzRwSkctUEE3cUZDei1kVkVBTWNjNlF4U2dvQThFUWVqR1Z5QXZxUmcxbkQ5Rm9CN2pqVHJqRWVBdFdaUGRQTVdQczlTcm9SSmtWcHdIX2xLSHZud0E?oc=5",
-      "published": "Thu, 10 Dec 2026 13:02:02 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -4,
-      "matched_keywords": [
-        {
-          "keyword": "advance",
-          "value": -2,
-          "category": "escalation"
-        },
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Car bombing in central Kyiv kills four including senior military commander - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZURiZ3p1RzR5NXBuRFROLU50a21kZWJsTWxvMjN1N21oaE5Ic0JxLTNuTjBmcXlDbE51S0VPTjlxSVVjMHZXNUc2UDNYTy05QnRqcnJ2clJCanFTTUxEMnBySDdpblV0Y2JqYTlxcWpCbnpQa1AwalpCZFNJdk1uMlIwVDBuNElDbWxQbVRlT0F0OTVKamk5U2V2cC1qMUwzQ1NvbEhheXpybWZ3TzVsM0tRaFMxbm5yb21mNnpCLXpRYk5rNHdLbUJMSQ?oc=5",
-      "published": "Fri, 11 Dec 2026 13:44:18 GMT",
-      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -4,
-      "matched_keywords": [
-        {
-          "keyword": "bombing",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "kyiv",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
       "title": "Russian Offensive Campaign Assessment, December 9, 2026 - Critical Threats",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZThtUFotd1RHUjQ4dVpBLWZxWTVKQ2QxWmdXbmw4N1Y3RUY1bktLVWF6N253Zk9NcldSUkFxZGhYY1QwRXc5UHJOZFpuaEE1SVpQNkFJTlZSbnh1b3lhazVKWjhNXzh1ck9YcHpkbXZKeVFUOEpaeGZZckNZeFN4RVgxeUlxVnpNVnY2TWtkQjJBUEozZjFseURB?oc=5",
       "published": "Thu, 10 Dec 2026 21:01:38 GMT",
@@ -623,8 +603,32 @@
       ]
     },
     {
-      "title": "Analysis-Ukraine hits back on battlefield while suffering under Russian strikes - Lexington Herald Leader",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wRzVvbWdtRHBHclpfUk1SQkhXZnROcERRTmZ5cmhiSEtHMkRhVVNEcWItQ2FNTWZPUjZmT1NaQ3NmXzlwZ3laUWE1TWZXWFFTbHhETWpnRHpXVnluMDVkOU8taFpUUks3NHVZT3ZXTlFPck1uN01RcTRB?oc=5",
+      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 - WTVB",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV9ZMnB3d0NFc1JCQ0FUYlZLdDR3aVU5VTBHcFYyUDZpMHZobHlRYm5UaGJpYllpZHlGeXJUbk5ld3ltM1JIMWUwZWhkQUpfWUJ4OGtHNWRxbVZoTGxHMjNOQlZwT1c3azE5eE9BRnBSM1Ezb1phMlBNdmVCTjhBWWlyeUYwUnVfOXV6OGFZT0VKNVFnRDJCdV9valNIOUFYbnVDY0tvb25SRUxjQ0lDZF9YaVI?oc=5",
+      "published": "Wed, 09 Dec 2026 17:17:28 GMT",
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -3,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukrainian",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Analysis-Ukraine hits back on battlefield while suffering under Russian strikes - Durham Herald Sun",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40blZUaEU5bS1jN2d2ZnI2OG9KcG03dUluZzAyelVWM1JtZUdaMHVUZDZKY085bW5HeGYxZER2Mk5wRkNZU2xnb1ZmUXgtb0FGLVl4RVNYTlItd18ya0RRV0g4RXZiblZBQWllUk9oSkFDd0RaUWhzaEtYUQ?oc=5",
       "published": "Sun, 13 Dec 2026 09:46:04 GMT",
       "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -12,
@@ -667,30 +671,6 @@
       ]
     },
     {
-      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 - WTVB",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV9ZMnB3d0NFc1JCQ0FUYlZLdDR3aVU5VTBHcFYyUDZpMHZobHlRYm5UaGJpYllpZHlGeXJUbk5ld3ltM1JIMWUwZWhkQUpfWUJ4OGtHNWRxbVZoTGxHMjNOQlZwT1c3azE5eE9BRnBSM1Ezb1phMlBNdmVCTjhBWWlyeUYwUnVfOXV6OGFZT0VKNVFnRDJCdV9valNIOUFYbnVDY0tvb25SRUxjQ0lDZF9YaVI?oc=5",
-      "published": "Wed, 09 Dec 2026 17:17:28 GMT",
-      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -3,
-      "matched_keywords": [
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukrainian",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
       "title": "Misleading jobs lure South-east Asians to Russia’s front lines - The Straits Times",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHQ3ckJrcDRPcmlWaUVzX3hFcnVLYzZKcGM3SkJFcE5ib1NSbnF4bUZPUE9jVThKTGhCWlVHMHZmdURMdTJGaDVJelM2MW1oZmVjaVVXc2MxSjJxMW1kOVBIc19PbU1ZbGxwOFJ4Zmx5ZmhWd1gtOVV2TndDX1NZUDEtMDJiTE1Qb2lrT05TQmtFU0I0SUdCSzlLWFZrdVJIRU91NjB3?oc=5",
       "published": "Mon, 14 Dec 2026 05:20:00 GMT",
@@ -705,9 +685,9 @@
       ]
     },
     {
-      "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it. - The Japan Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0QzRWtTZjFIQzFacHBWTXo4UFVqeUlhR0pOMzE0NGx4RF9wd3p0WjZQc2VjR3JBRThVc1ZNcHZjbXFNU0xfX19yZkE5alNCdEx3Q3RBX1MyazJrcDJ6dzIwdlVVc3JOdjYtYXRJOEFqblRVOGlJUXluN1RSWVZHd3ZFanZhajd4?oc=5",
-      "published": "Sun, 13 Dec 2026 08:47:00 GMT",
+      "title": "Putin Set Out to Capture Ukraine, Now He's Trying to Destroy It - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWhQLTBlcTJ3T3V2RmxfclY2T1lVM083UXZYR1laV2VUX3Z0LXdMVlloa0I3TzMzbmx4aWFDd292RUNJaGVPRXROaG5qOXNVRndPa2l4am9xS0M3Y1BHdXlrTExNcFNSM3otYW40eEhKVFVTbE5UVDk3eWkzWFJVV1Fyc1RJNHo5VTRJZVBRS1JLZXlvVS1zSmF1LXZXXzFZUUY3LVRwUnlqOFJVUmh5S0hVbw?oc=5",
+      "published": "Sun, 13 Dec 2026 10:38:51 GMT",
       "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -2,
       "matched_keywords": [
@@ -722,6 +702,47 @@
           "category": "ukraine_context"
         }
       ]
+    },
+    {
+      "title": "Romania Scrambles Two F-16 Fighter Jets Over Unidentified Aerial Target Near Ukrainian Border - UNITED24 Media",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZVFEOElacXZSZFExNmI1U0lKWW1haGFmVFBpNjJWeXR2bWVORjhjdkJnVHpTbFJiVnN0VzFST1dlSnpCczZNRG5Cb3Z6cEo4SWR6NEM0NmJoY21EeUROS2s4TG56c2hVTUJBN0VpUWJrN0k5LVJvMDMzamtqRVlDTGlOQnJKRXh2MllzRjgwY3A3STk3NzVBcUhHZ1RseEZoYjgzMnNHOHdGT2RTU0o4UFVmU09oZDNXNFN1cnIwVkt4dTlrcHRIaHBucXpwU1NBWThMYmM1aw?oc=5",
+      "published": "Tue, 15 Dec 2026 21:24:08 GMT",
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "ukrainian",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "f-16",
+          "value": -1,
+          "category": "support_pressure"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine medal for Extreme Medicine co-founder for £4.7 million humanitarian work - University of Exeter News",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcFNxRk9mY1lxZHpVT1BDRHQ0bTV4emJxZUhPYlQ4TG9kRE9UdTJQMFJhNjZ1UTIxd0lERVZOQ2hYV1VFTlFIYVhqX0YycTNTaG1yOFR3aFZQSnB2YURhYmQxU1Nmb2pyU0s5LTlmcFNBbkk0U3JGMTBneEN0MHFKdy02N1FkZlU2WTlMNmE4QjFJQ1F3dmxuVFpxWV9WWFF4ZUVqZ3NIVF9vMUtDVVlpZXBWVkczMkZTWnd0UTZORFRRZXFuUm1sUWVVSmVQYjFjNUhkNm9VdkFDUQ?oc=5",
+      "published": "Wed, 16 Dec 2026 13:08:54 GMT",
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -1,
+      "matched_keywords": [
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "The situation 1723 – December 9, 2026 - Spartanat",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80aTd2S0RwSEtuOWx0aFJaWUFMbGdOc1N3NURFVHk3ajZkRXFCZlNCQ0FqejB4Q1lOZENzZ2NaUkxDYUdPZVRaT2JNUzJ3eFVHQzhJTk95aS1hcXpNdWNQUEZNN0U1enpDdXBJ?oc=5",
+      "published": "Thu, 10 Dec 2026 05:51:51 GMT",
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": 0,
+      "matched_keywords": []
     },
     {
       "title": "Russian agent pair sentenced to 15 years in prison each for arson attacks on Ukrzaliznytsia facilities in Dnipropetrovsk Region - ukranews",
@@ -758,6 +779,25 @@
       ]
     },
     {
+      "title": "Deluded Putin just got burnt with a killer insult - inside the Kremlin they'll be raging - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcEIwSFNXOFFiUTd2LVNjVnN0cnFKNURibjBHWEE0cXRfaWdNdjkycjhDNVZfeVlneW5nWnBiR0gxazVBMHZfOGFNVmRaOVNhcTBNUGpfMVhIWWhKaHMtd1Q3ZDliWjlzaXY1ME1ydy0yYWhUTzUyaVZrYldlS2VUb3JyNWhBdjQ3eG9McDFJNWRFSktp0gGaAUFVX3lxTE9UemFERTdHaDRIOEJNb2NIbTQyU21uUHRGYjd3UnR3MGpEMkM4NzlCRlBfU2ZSOEJucHFpaWFCZU5NUHdxRm80V3F0YVhGNk9xY3RLcVFZOEpYZGpHVkdGTWtBRGhEaV92OTl3dVJlcTZKUDZFTGxKLUVTdnZVRlE4aGlNVUt6SlNTbVpRenlRc1lZUzZuaGY0MlE?oc=5",
+      "published": "Sun, 13 Dec 2026 15:00:00 GMT",
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "kremlin",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        }
+      ]
+    },
+    {
       "title": "General Staff reports 157 frontline clashes on December 13 - Цензор.НЕТ",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHg2SDMwUkdXNUJrME0yY0dwc2hVdk1UTmh5LWRaVlRkaFRBS0YxTzN0SlRoU2JDbWVZMmZzbEpGNHFuYTBCY1I2dktEcWRqRm9YY05VNkRCVFc2aVdKQ2JwZ05IWkJiLWZocXpGd2hheGdBT0hHY1RMVzNEUkhreUt4M2N3UVdYUHpMMGVfcWxmSGdHTEp5T1U3eUtPbTlKNE1yc2w4aldEUkRvX2g0dmRVWHJFSHhKY0l0Q2RLTG9kSlk5ZUxB?oc=5",
       "published": "Mon, 14 Dec 2026 09:49:00 GMT",
@@ -790,6 +830,20 @@
       "matched_keywords": []
     },
     {
+      "title": "CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine) - fundsforNGOs - Grants and Resources for Sustainability",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVF0bV9DV2V6Wlg3MXpjS1MwYjJKU2tKcnBKRkllaFd0VDdPRDFZckNQemE0YzBiTHVydEw2bThMd1o0WWFMOXc0WlNNZTlsekVFOWd4V3pfeTBxOWhPa3dQUnhJaTlKVVdqUDRNU2ZzdE9EYlE1dGFuNG9TX2xvMDAyNGQ2M0p1cXBHblBheVNlRkVRSm5ZSlNpX29JVks5V3ZjVFBBTy0zOUk1bTc3d2JXSdIBuAFBVV95cUxQakhoQ0xVWmtjSGpnSzVZWUI4YUQ5ekdlYktvVndkQVhLQXF5SExlWlU2cFBhdGNMckdBNEhVakpmdFpNYzU3OGlPa1Vla3hYU0VJMDh2UGM0Q3otck9PREdNYjN4d2tybFJfS2xGYzBSTC1ibkNfZ2I1R2E5aGdYQjBEbjZtaXRTd3VObTVrbk5BcFMxb05qZ1Z5cDk0dEdFdDh3cjBCUzV6UTZraHo0M2xlOGhXSkxk?oc=5",
+      "published": "Tue, 15 Dec 2026 06:45:17 GMT",
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -1,
+      "matched_keywords": [
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
       "title": "Presidential Honour for the Founder of The World Extreme Medicine Fund - Pressat.co.uk",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDItcGlkcWphRHQySDIyUmh2OG5GNWowMmpSclJ1aVhPcUw1cS1SNVhIcmgxelRkdE9TaG5WVTFfYlBadFp6VWx4eG5xVDZGamdxa2Fac2FVazgzYVdqazM0NGt2WTE0REFFSUlWTEVZd08zeFVROENuZmZBRFRiNVdyYlJxN1hvQkRSdFFzNUtfQWd3YUU4SlhncnVGMGtoc0Z2MmZwa25TdXNPdmRCZ0ljeERjUENZaTFNWTM1dHJpdHdQSDAwMUZnci1uM0xL?oc=5",
       "published": "Thu, 10 Dec 2026 16:26:17 GMT",
@@ -806,21 +860,40 @@
       "matched_keywords": []
     },
     {
-      "title": "Deluded Putin just got burnt with a killer insult - inside the Kremlin they'll be raging - Daily Express",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcEIwSFNXOFFiUTd2LVNjVnN0cnFKNURibjBHWEE0cXRfaWdNdjkycjhDNVZfeVlneW5nWnBiR0gxazVBMHZfOGFNVmRaOVNhcTBNUGpfMVhIWWhKaHMtd1Q3ZDliWjlzaXY1ME1ydy0yYWhUTzUyaVZrYldlS2VUb3JyNWhBdjQ3eG9McDFJNWRFSktp0gGaAUFVX3lxTE9UemFERTdHaDRIOEJNb2NIbTQyU21uUHRGYjd3UnR3MGpEMkM4NzlCRlBfU2ZSOEJucHFpaWFCZU5NUHdxRm80V3F0YVhGNk9xY3RLcVFZOEpYZGpHVkdGTWtBRGhEaV92OTl3dVJlcTZKUDZFTGxKLUVTdnZVRlE4aGlNVUt6SlNTbVpRenlRc1lZUzZuaGY0MlE?oc=5",
-      "published": "Sun, 13 Dec 2026 15:00:00 GMT",
+      "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - AOL.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3lQY05jaXF0dXUyZkwzV2EwdEdzWHQ0V1B6WmVuWVhxcUt3M2phT0NlclhuNmlUTUx6czNhOEt1aXBmdVJPN0VYT2hyYXZ1Zzk3NGx4NFpoQUJCc01LSEhRN2pkYlZuVU5NNk5UXzNsVk9ZTk4zU2xQMlRmR2RYY0tOU3Y5MEpC?oc=5",
+      "published": "Wed, 16 Dec 2026 10:07:05 GMT",
       "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -2,
       "matched_keywords": [
         {
-          "keyword": "kremlin",
+          "keyword": "ukraine",
           "value": -1,
-          "category": "russia_context"
+          "category": "ukraine_context"
         },
         {
-          "keyword": "putin",
+          "keyword": "zelensky",
           "value": -1,
-          "category": "russia_context"
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Zelenskyy Honored Soldiers of the Ukrainian Armed Forces' Ground Forces on the Occasion of Their Professional Holiday - UA.NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUR0VlgtS0xSTEI1TG9NR3gxWDJ0ZmVKTjkxandHRlZPcGdaV1pqYXBCZ1FyTVhZWm9SUlhWY0ttU2dDWFlfalVXOGxBXzVEbElEN2ZfdjRyY2hqMXhvQTNmQ1lGTC02N2U2SXJ3cmdrbVNfWTVtU3BDSnM3TmlEOUVFYkxSNDJsZ3BJZzBNeTZrN1FpNl9XTWdYVTBTQlI0bDlscTdqNmxVZw?oc=5",
+      "published": "Sat, 12 Dec 2026 09:26:53 GMT",
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "ukrainian",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "zelensky",
+          "value": -1,
+          "category": "ukraine_context"
         }
       ]
     },
@@ -869,61 +942,8 @@
       ]
     },
     {
-      "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkpvb09vcERVZzZybXVVSHNQZG5ZN0t4QWRPSnVmU3JPdVk1Y19MSU1BZTBteVVtSndSMHZGMUhZMmJvaFJPS1VFX21DNk1UQkg3enVOYVhSS3A5ZG1VQVludUFLX1VVV0ota3FYMFVQc0lLckx4aWZROVJUcHFyX2FYSnE3VW5IWE0zTi12a1NpV1NLRlBsMUo0ckZFMTNPTGJYSTV1X2VEU1FP0gGyAUFVX3lxTE9qSG9DbDJsczVaZWxNOTNROHptVldYc254VlVUalhhU1RDVkt2OUNoTjhWN1dkQTdjbEpGUG9iMlVKdFRvcm02VmVBcE9CNVJyTnFmandiOU5jaUJ6czQyaUZ1azFLRkJaRTkydVZneHZ6V0VLQ0xpLXk5S2dCaEFFVDFvc19iRnBDMXlrQ3hYdFBsTnNuOXl4VHhaQXlDazYwZkF0TDAzZE9EWHc4ZHVBT1E?oc=5",
-      "published": "Wed, 09 Dec 2026 13:52:33 GMT",
-      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -6,
-      "matched_keywords": [
-        {
-          "keyword": "advance",
-          "value": -2,
-          "category": "escalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukrainian",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Putin digs in on fake call to drag out war against Ukraine - Jefferson City News Tribune",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjRCUlpVZzAzWkk0cDFrVXpqcktyb2RnODlOb2xZZ3pEaVlNdEtMRXFuU2o0X2doczk0Q3g0bEZOc1d4WUxYNTVHOEpjTVBHVHMzZV9QZDhCYThadFFKZXUwSk1tVFdwTHhDX2JSQjV6S04xUGNTOXVFY1VxVXhIUjgxeFBkU1gzME1HWC1CNC1oUQ?oc=5",
-      "published": "Fri, 11 Dec 2026 10:00:00 GMT",
-      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
-      "matched_keywords": [
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - Boston 25 News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUZmVkFBVUEwU2hUMzVvU3BYVEZZMEVuSllWSm5vcW14ZGQ1ZWVvR0lFWVJYazFHTWxoX2hVQWttRi05dkIzbFE4bzNXRUlqTnBaUDNsRkNhd2xCSmlfeWZSY2hhdmtWUFAwTTR6T18xblMtdzZySEY1UFRTQnc3X0xHb2s0cGhuTENRNdIBoAFBVV95cUxOZXQwdG5Wa0lYZjF1ZGplNjV5cTNVd3lHVzNhYlB5MkRiMkdvWkJyaHZGRF9PMk02cEgxbGU4bVAxVWtJTHppT3NYQ0tzbENRNXVUT2JCYnJicld1U1ZZaFZILW04QkNPZkRGY05mWDZ6TVIxeDNudzAyREk2emxzMGp1Zlh5SUEyLXU1clVsLVpfYy1XZHFzRjN2NVBBcUYy?oc=5",
+      "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - WSOC TV",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYjBLQ3A5Vnd2Ui1MS0FPMDd3MUxoZzlJWGp2SmRvd1I3Qm5fd0ZMWnZ2OG4yWkxLM1UwRTBrS3I3NUlBT2dBcFVlV1FhcXdESVlzaEFaRHhWSTNIMm1lcFpTU1ZCWWtISllhaU95MlRucF9yVHVyWXROSk43OTZuNHBEUDLSAZgBQVVfeXFMTjh6em1ibDNGb2xSWGdNaE1oQjVZUmpnSjNLTGdvb2VtdjhYSDJ6VVhuZEVuUkIyS0tFU3ctVjBBbmhoUGtLSmR6cFhtNVJQX29Qd1IwaVoybG8tYTBTU3ZfcDVFM3hNaXo2Z0RyNW5WN0RJRDdmT1I1NzRfTFdMSklIeElhcjJTdWI3c2p6U3UtNmtaS3VsVEg?oc=5",
       "published": "Wed, 09 Dec 2026 18:20:55 GMT",
       "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -6,
@@ -950,6 +970,35 @@
         },
         {
           "keyword": "ukrainian",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20 - KSL News",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalFINW1XZVQwVWxTM1JuQXp5a2VwZU5Cbmcza3FxdUx1OFlmSEJmV3pwNzl6a2hMSFp5Nk12N0lwWlNVM0RFaVNTSVhyVFdkdkEwLUVwcGVhTzFxN1A4TWR1cmFzWlpQckJDOG81SnA5SDA2bFR4Ul9xM1J5a2tsUUtaRmQxMlZBQXB3SU9pSzRLS20tOTktNlBsU1JJNjdOMTREY1hKaTJERlM1emw2aENuQ28zRG5qVFkxLXhkVzlQMlNlRmRr?oc=5",
+      "published": "Fri, 11 Dec 2026 15:55:52 GMT",
+      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -6,
+      "matched_keywords": [
+        {
+          "keyword": "attack",
+          "value": -3,
+          "category": "escalation"
+        },
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "russian",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "kyiv",
           "value": -1,
           "category": "ukraine_context"
         }
@@ -1005,60 +1054,16 @@
       ]
     },
     {
-      "title": "Russian strike kills two in Kyiv region after 16-missile barrage - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTFNsRGx3VURRMnVwamRyY29qQzNtQkc0QWhtQ1lyTjRXNjE1T0dkWGVBUmxmeXd4SFY2MXpPUnUwYVZHNEVxVm9JUWg4OXM1Q2V1SVkzaWk5V0otU01pZmdTRTREcFFvOGQ3a0tyak1fU2VVNDJvamM0UXE2cWstdXh2VnRrUkxhclZRWTJGRTNzbzl1SEphaUoxZnQzMUNuem81M3ZHeVJDSjdROWJaQV83RVctUQ?oc=5",
-      "published": "Fri, 11 Dec 2026 12:32:02 GMT",
+      "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander - reflector.com",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbGliNU5aZ1YzbV9pQWVkRDV5dk5oLWdyYWlCdEpWNjdSZ3FBLW5UTTB2eGdHWFZfUHFFWkFLRmFiLTdaelYwN0VYekJhUHNWU3JRYXdDS3pWamU0VnNlMUpRcnlmYnBISGROWkpIYnRYYU54ODJ6YzRUbzJNSzBObGZhWGpjVmh2clEyQ3c2SHU2S0dwNngwWElEQ3VHaTNUaEE3eUpnQnRUOFNCSFhZUDFodW5qSW5tY19KSl9GQmppZXBWOHE2eFVVS196YXZqekRGNnF0SGRsOXdzdnIwXzJkWk4?oc=5",
+      "published": "Fri, 11 Dec 2026 14:53:15 GMT",
       "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -9,
+      "score": -2,
       "matched_keywords": [
         {
-          "keyword": "missile",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "strike",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "kyiv",
+          "keyword": "ukrainian",
           "value": -1,
           "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20 - WVNS",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbmtTYi1pVUlDMGoyMlk3ZEdHa2Flb1l5eXNMVm93UlRWRGtBTzJXR2NtamNyRndIUzE0MjVlV3ZJM2FIZGtDMVNxRDh3YmpTUGs3X045cTdDUjk1MXJSZHhUSE5JS2ZncVQyS09yN1lZTnkxSEc5c1otWDZ1NEtXcTVId2gyMExHVC00UFRmdmk1SDRMeTJuN3dUQVZaWGNvaGl4ZjdlWkx1ZUowNmxEelFraXQ0QktURzE3VDlGcExsT0o1MG9qeC1lYXnSAcwBQVVfeXFMUG5rU2ItaVVJQzBqMjJZN2RHR2thZW9ZeXlzTFZvd1JUVkRrQU8yV0djbWpjckZ3SFMxNDI1ZVd2STNhSGRrQzFTcUQ4d2JqU1BrN19OOXE3Q1I5NTFyUmR4VEhOSUtmZ3FUMktPcjdZWU55MUhHOXNaLVg2dTRLV3E1SHdoMjBMR1QtNFBUZnZpNUg0THkybjd3VEFWWlhjb2hpeGY3ZVpMdWVKMDZsRHpRa2l0NEJLVEcxN1Q5RnBMbE9KNTBvangtZWF5?oc=5",
-      "published": "Fri, 11 Dec 2026 11:01:50 GMT",
-      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -6,
-      "matched_keywords": [
-        {
-          "keyword": "attack",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
-          "value": -1,
-          "category": "russia_context"
         },
         {
           "keyword": "kyiv",
@@ -1131,11 +1136,19 @@
       ]
     },
     {
-      "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts - The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUFyVHZZdHRNYUh1a2s5eF9Jajh4VUdNZVR0bUJsT2lhMkIxWHBmZjNlUXZJbjdHcVJjMnN6QTBzU0ctS05HTjlJb3F4eW1JUi1VMExRdXRFenoya0pySnF6b1pHbFBBZW1uOVM3cGxiY2gxLXdneHd6eVdxQkRvam1sNUF6dDhnV1g0NHBsMFNyVlRvQVRCR3FTMTd0cEJOZEdGOS0tR3lWaDFWekU5QjBR?oc=5",
-      "published": "Tue, 15 Dec 2026 20:14:00 GMT",
+      "title": "Power outages from east to west — where there is no electricity on December 10 - Українські Національні Новини (УНН)",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXZPVDV4ZUduY0V2dF8wTFIybFpjTXhhVzBDanUtR21PT2EwZzY4NHYyY2xhUVJJeWIyME9DMlZwRXBTdzc4NDQ2TDA5S2FERWpOME5fMFk0cWstZzg1dGR5X2pKM05zc2NJb19xTXpWNExuX3NDVzVRTkdhUzBPR0pSSGoxeGg3dW9INHZ1aW9MbzZJZm5BRFVLYXdaMkRL0gGfAUFVX3lxTE1BTUxDTWJlcWJqcTNYWXBhdm5HQlNvRkFHb2J2bXR1VXZGVl9mNnZSa1BJcVJrLTZaWDFkSmt2dk5VblA2bVNNbVp4MlQ2di1iazlwNmxrbXJJUE1KTnZjUDViWjNkTzBrSmxrTW42MTFmVkhCWmh4T19mQVVXNVBqd2lxZWsycDlHMWhoV3hFZmN6UDE5NnFSN1lhNDNJVQ?oc=5",
+      "published": "Thu, 10 Dec 2026 08:46:28 GMT",
       "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -7,
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Russian strike kills two in Kyiv region after 16-missile barrage - Belfast Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVVac1JDdXlVMWs4LWpZOTRfM3YydkNqOVZBSEtsR04tNzRreUFkTWNsc2xsVC0wTjRadHE2TWZiNldaSVBETnJRcXF5QkVlZ083d0JuaE93YTVReFQyY3VkSHcwamdKOUtpMUZmRjdSVjRBUVBxWGJHN0FwVk9iT3BuRThyM2d5QVVCb21va0g4Q3F6cmJKeTRYUDhfdnFGU2tEWjFnWEZiaWFJZXU2THpkMEswbzY0QzYwYm1VWmlibTgzazlrWWFna0s?oc=5",
+      "published": "Fri, 11 Dec 2026 11:42:37 GMT",
+      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -9,
       "matched_keywords": [
         {
           "keyword": "missile",
@@ -1143,14 +1156,9 @@
           "category": "escalation"
         },
         {
-          "keyword": "attack",
+          "keyword": "strike",
           "value": -3,
           "category": "escalation"
-        },
-        {
-          "keyword": "peace",
-          "value": 3,
-          "category": "deescalation"
         },
         {
           "keyword": "russia",
@@ -1163,63 +1171,7 @@
           "category": "russia_context"
         },
         {
-          "keyword": "moscow",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
           "keyword": "kyiv",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Power outages from east to west — where there is no electricity on December 10 - Українські Національні Новини (УНН)",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXZPVDV4ZUduY0V2dF8wTFIybFpjTXhhVzBDanUtR21PT2EwZzY4NHYyY2xhUVJJeWIyME9DMlZwRXBTdzc4NDQ2TDA5S2FERWpOME5fMFk0cWstZzg1dGR5X2pKM05zc2NJb19xTXpWNExuX3NDVzVRTkdhUzBPR0pSSGoxeGg3dW9INHZ1aW9MbzZJZm5BRFVLYXdaMkRL0gGfAUFVX3lxTE1BTUxDTWJlcWJqcTNYWXBhdm5HQlNvRkFHb2J2bXR1VXZGVl9mNnZSa1BJcVJrLTZaWDFkSmt2dk5VblA2bVNNbVp4MlQ2di1iazlwNmxrbXJJUE1KTnZjUDViWjNkTzBrSmxrTW42MTFmVkhCWmh4T19mQVVXNVBqd2lxZWsycDlHMWhoV3hFZmN6UDE5NnFSN1lhNDNJVQ?oc=5",
-      "published": "Thu, 10 Dec 2026 08:46:28 GMT",
-      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": 0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Car bombing in central Kyiv kills four including senior military commander - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZURiZ3p1RzR5NXBuRFROLU50a21kZWJsTWxvMjN1N21oaE5Ic0JxLTNuTjBmcXlDbE51S0VPTjlxSVVjMHZXNUc2UDNYTy05QnRqcnJ2clJCanFTTUxEMnBySDdpblV0Y2JqYTlxcWpCbnpQa1AwalpCZFNJdk1uMlIwVDBuNElDbWxQbVRlT0F0OTVKamk5U2V2cC1qMUwzQ1NvbEhheXpybWZ3TzVsM0tRaFMxbm5yb21mNnpCLXpRYk5rNHdLbUJMSQ?oc=5",
-      "published": "Fri, 11 Dec 2026 13:44:18 GMT",
-      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -4,
-      "matched_keywords": [
-        {
-          "keyword": "bombing",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "kyiv",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for ‘deal’ - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYnA5TWVOdGlURGFRNDVVWTBnQmREWjF1Y1NtcHBLS3I5MUZKVXhXSHVRWS0tQUFSc01yVXM2TkRVd0dDY0VJLUlVcEV5VnN5Uk45VVFiNWNISnNKbmdvX3hjdThLWEY1YW8ybWl1WmduUU14Q2lDTkNidkFfdGZmc19KVVhBVmlYVHNaOFdFNHllUkdjVUhZTFIyNkVPdW56YzFUeng4NkRhMUF6X3FvS2xBd3VQMHhLQ3NLV2wzWlU?oc=5",
-      "published": "Sun, 13 Dec 2026 12:35:09 GMT",
-      "source": "\"russia missile attack ukraine -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": 0,
-      "matched_keywords": [
-        {
-          "keyword": "deal",
-          "value": 2,
-          "category": "deescalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "zelensky",
           "value": -1,
           "category": "ukraine_context"
         }
@@ -1360,6 +1312,30 @@
       ]
     },
     {
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side - NPR",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sWDdDN1pEb2JPQXdvWmpsbnNscko5X0Y0NE4tZ0psNGs1TW1EcERqdzlzdElmSjVlN0hFMDA5LVpOU0dNVkYzblVWa0lOM2JaRENnVU9FUHh6QzRFbnNRNGJOY0VVN1NLMTBPT1JHRmVuR3ZnZG0tcGlrbTNaUQ?oc=5",
+      "published": "Wed, 16 Dec 2026 06:48:18 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -3,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
       "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange - PBS",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZEFHZTRBZlVFZzFlaDhVcm1yd0phc0lRb3dETndxLUlxMzhKV2Y2eTF0VUhmR0RYd3FnUEFGdmJPbGJwNHoyUnI3QUU1ajJTRDdTZEtFOGk5LXRzRnI0Szh4UFN3UWd4NG5femJUNXpoZUp1TUh6UjdLMjZKZDJhQWVaS3dYaF9wZUk2OUhSRDlkNzlJdUFpQlVOYTAtS1JHdEZFejRfMjhGVFF4aHd3bURkS1ljLTV3Rk9ETWNBdHNKbGUyNUVHZExLMG5iM094NWdxemltbnJkMDhraEVr?oc=5",
       "published": "Fri, 11 Dec 2026 17:52:29 GMT",
@@ -1380,6 +1356,54 @@
           "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Zelenskyy says he is ready to step down if Russia stops the war - The Japan Times",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzZJd3RQd2tQZGdrcWFBSHdId1k0YVlsZ282MTY1UnhiQ1ZOLWgwV2VuUlUzWldJOENFTDlFQzRkcWFaZkFhZUc2RzdQYXpVaE5CWEszUG84WmRNSnJwZmQyQmpuR1AwOWhlRWhESDJWUGhJVngxRUEwUWRMNVRkUFk2Nm14M2ZBNjRSdzh6X3VZMDBPcVE?oc=5",
+      "published": "Wed, 16 Dec 2026 06:41:37 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "zelensky",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Trump envoys oversee massive Russia-Ukraine prisoner swap - KVAL",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWDd3ZUVwWDRsczlyZDFWbnFKcTM2RFJsejZvUkczXzNmcDdMYjhFNmcyYmtDWkFGVGltNm9YMFJNZEVZM0VNUHVsU3NFV1dubmtUOVl5SWZ5QWRuQWNRYXhMNDJWRTBJdF9tSnNCYjNyOVNOWEdEaUhidEEzandFbTc1WHY4YmRZNkhSTEljd0tTNjB4Q0tjSC1aeGxtb05HRVNNS3NRcFJTSmRpbUdBZWpVdnlQYTJWNVBsOEJfazBaV09ZLVRna3IzTktnb1pkUnd0Rk9JcFpaRVF1akZxbWJ0WDRENlljd3Q3VkZWdWgteVlFWEZ1OGs1ckFEMXVMdlFXbU5fQVRYN2ZzaFVtbGcxRERpdFRfOWV6TkFB?oc=5",
+      "published": "Wed, 16 Dec 2026 12:59:39 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -1,
+      "matched_keywords": [
+        {
+          "keyword": "prisoner swap",
+          "value": 2,
+          "category": "deescalation"
+        },
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
         }
       ]
     },
@@ -1408,19 +1432,24 @@
       ]
     },
     {
-      "title": "Trump says Putin agreed to Ukraine ceasefires, 3,404-person prisoner exchange - WLUK",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeVJJX05DSDRlSHpsX0dXTDhzOTQ3TjgtZWJGeGRfSnlJX3Z0YVVmU3VkZWxxQVZ5VVlEc2k2VjhkSERSNHRERjhPUDF5ZFRTUlVCQ1JDNEZ3RFk2N1VZaXpTMkEzem40RGtOSUN5aG1OdVVCTUQ5QVk2V1JBWnRVVElLSm5wN2JLNmV1YWFhNUdMVkp0c053bU5zb0hCbktBWXBvY05qV1VhN3U2VERraDZycXpaQ0hLTUtOVkVpWTRGUjZvOVVMc29fZ0YwOGlGTjJXTFEySm8xT1QxUkhYay1NMjZ1ZzlDUTBpOEFpZ3Y3Ym5LRGV4VHlpYlFpUjRFRXU4RjJVSnY4d1JXblE?oc=5",
-      "published": "Fri, 11 Dec 2026 17:27:03 GMT",
+      "title": "Trump touts G20 summit wins as Russia-Ukraine war dominates Doral talks - The Center Square",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSE1EaTlwbHFVbk5HaFZaelFMX0hIdTdSaUhVVTNabHFoLWNDcV80RVB0dWVxNXpQWUVYRUFtM3BfRzdQRU04bVlLR2hHLUhYbjdlaFdqRlp5RmVnR2JmUWRjNzRBX1N5TWsyQUlXOFhidkpnRU1sWkdqd2ZyYVVjcExOOUlBbXJTTFNJRmJjV3F4d05SQUZxbWt30gGaAUFVX3lxTE9ITURpOXBscVVuTkdoVlp6UUxfSEh1N1JpSFVVM1pscWgtY0NxXzRFUHR1ZXE1elBZRVhFQW0zcF9HN1BFTThtWUtHaEctSFhuN2VoV2pGWnlGZWdHYmZRZGM3NEFfU3lNazJBSVc4WGJ2SmdFTWxaR2p3ZnJhVWNwTE45SUFtclNMU0lGYmNXcXh3TlJBRnFta3c?oc=5",
+      "published": "Wed, 16 Dec 2026 01:30:00 GMT",
       "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": 2,
+      "score": 0,
       "matched_keywords": [
         {
-          "keyword": "ceasefire",
-          "value": 4,
+          "keyword": "talks",
+          "value": 2,
           "category": "deescalation"
         },
         {
-          "keyword": "putin",
+          "keyword": "summit",
+          "value": 1,
+          "category": "deescalation"
+        },
+        {
+          "keyword": "russia",
           "value": -1,
           "category": "russia_context"
         },
@@ -1428,6 +1457,11 @@
           "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
         }
       ]
     },
@@ -1456,22 +1490,12 @@
       ]
     },
     {
-      "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’ - Newswav",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUE9idk9sR0tjQXNTNml4ZnN2YTRtMEYtVlMzZFBtVW1wRWZVTFVXWG9jci1iUTJtdEI2T2R0dWJWQzhvWS03OHJoVVdwXzlkUDNpb2ZSUGVNcUtPc1BXVHpuOGdkVjJoX01tdUVIdmZFOU1yam16THF0dy1vM2xfSDJ0YmFVVDU3RFpFdmkxeUQ3VFJmMzlSZ0dlSEdmX1R2aGU0MkFONHlvWmJIV0x5SnJJUHhTZ2s?oc=5",
-      "published": "Sat, 12 Dec 2026 13:45:01 GMT",
+      "title": "What does Putin want from NATO? A pullback from Eastern Europe and no Ukraine in the alliance - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2drMUkyS3dQVzBqUUk4dE1KVXhiWDVwdm9CMnBrV1hJMTl5eExQbWdaX3dfMnQ3V29EeXlfUWV4NURIWXo5Q2xEVGFRS0tSWVVmR1BTZ3FSVkFjLUlpMVI2VXlOZXlPVlQyUl9CWmtuU2RPSVhaN0dBeS1iNHIwNS16enlld1lUelJ3U2xVNjRHY3NHa1c3bjgtTDZDbUNpU2pRLV9FQXlwbGptOHdKNkRIc3RHdw?oc=5",
+      "published": "Sun, 13 Dec 2026 15:35:52 GMT",
       "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -2,
       "matched_keywords": [
-        {
-          "keyword": "ceasefire",
-          "value": 4,
-          "category": "deescalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
         {
           "keyword": "putin",
           "value": -1,
@@ -1481,21 +1505,6 @@
           "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
-        },
-        {
-          "keyword": "kyiv",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "zelensky",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "russia+ukraine",
-          "value": -1,
-          "category": "joint_conflict_context"
         }
       ]
     },
@@ -1533,6 +1542,50 @@
         },
         {
           "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’ - Newswav",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUE9idk9sR0tjQXNTNml4ZnN2YTRtMEYtVlMzZFBtVW1wRWZVTFVXWG9jci1iUTJtdEI2T2R0dWJWQzhvWS03OHJoVVdwXzlkUDNpb2ZSUGVNcUtPc1BXVHpuOGdkVjJoX01tdUVIdmZFOU1yam16THF0dy1vM2xfSDJ0YmFVVDU3RFpFdmkxeUQ3VFJmMzlSZ0dlSEdmX1R2aGU0MkFONHlvWmJIV0x5SnJJUHhTZ2s?oc=5",
+      "published": "Sat, 12 Dec 2026 13:45:01 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "ceasefire",
+          "value": 4,
+          "category": "deescalation"
+        },
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "kyiv",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "zelensky",
           "value": -1,
           "category": "ukraine_context"
         },
@@ -1588,38 +1641,28 @@
       ]
     },
     {
-      "title": "Putin’s marathon press conference offers no opening on Ukraine peace or de-escalation - EUalive",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeE51em5yQXlpQWg3c3JXQWstSjBWTVlQcmVfN1NaMkdZc2JkQVhVZlNhZllKT25GNDBOWlJPNVE4bVlFeWdrWG5IQkc5Q0VrWHNMS2pMNlRhMzhJQnF6NlFhVmhSWFVsVGxPT0tJSndPZW1ZdkZfRXlrRGhNa25iWHUzVmJEZWRaOGd2UEJ6NGFmWEJQdFdSNWdGdmV5Q2ZkcEpZSzcwR0M?oc=5",
-      "published": "Thu, 10 Dec 2026 14:57:24 GMT",
+      "title": "Zelensky Says He Would Step Down If Russia Ends The War - tovima.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjhqemlJSHF5RmFpYkxQZE9qMmk0eVZsb2N3WVdvRlF6Vzhfak9KTkwtckNEVm1OWEliZWVEa2diY2wyTm9BNFlrSFdNNGY5Z1UzVlh2R2l6NkFpcUtIOEVHbWdsUUxzNmt5Q1VFU01KX19tWk1TNER3eV9nQVBacEVGN0VVcFh3c2hIMFB3?oc=5",
+      "published": "Wed, 16 Dec 2026 13:09:08 GMT",
       "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -2,
       "matched_keywords": [
         {
-          "keyword": "escalation",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "peace",
-          "value": 3,
-          "category": "deescalation"
-        },
-        {
-          "keyword": "putin",
+          "keyword": "russia",
           "value": -1,
           "category": "russia_context"
         },
         {
-          "keyword": "ukraine",
+          "keyword": "zelensky",
           "value": -1,
           "category": "ukraine_context"
         }
       ]
     },
     {
-      "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap - CNA",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFR6RUxOSlFXR1VZVUU2X1ZBMlVXWG9fc24yQmtmY2dQQnA5OUVQVkNzZ3lRMDVWWHhVbmdBQ3B4MEdZQmVhTXlzVlhOMm1OMm1qUnc2cVhpZWp3N1ZLY2tFNUw0OXpCalVucUFDYWpzMVdFWU5VMVhfclozLUh2WTBxSGZjdW02VC1MRGJndnZhZHV2aGRlQ3lkZzRTbGtWSEM4OUlGdw?oc=5",
-      "published": "Fri, 11 Dec 2026 18:39:00 GMT",
+      "title": "Zelenskyy and Trump hold talks amid holiday ceasefire push after Putin’s proposal - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQjUtNWdQajRCWktPd1ZORWNqX3NBLW5xcmpxdWQ5MU0zTDdaMnNTMVQxNTVTa3p2V1Byc0ZWalhQdXFWWFJka0tnby0yRzlBZmZoeC10YS1DQ25GZmRSd3ByUENNT0wwczZtSk82YUVES3RSb3UyT1oxVVhBT05ZRGRoaTdkZnl2Vi0wQzRYeWtvMkZ3ZGRCR1VBLTJ4eGYyeGtCSUUtMW0yNEF6VXJ4cFV3THJqNjFxQmZoWEFqN3VEUElsX3l1dUxZR1dXU1R2dldn?oc=5",
+      "published": "Fri, 11 Dec 2026 22:36:51 GMT",
       "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": 4,
       "matched_keywords": [
@@ -1629,7 +1672,7 @@
           "category": "deescalation"
         },
         {
-          "keyword": "prisoner swap",
+          "keyword": "talks",
           "value": 2,
           "category": "deescalation"
         },
@@ -1639,7 +1682,7 @@
           "category": "russia_context"
         },
         {
-          "keyword": "ukraine",
+          "keyword": "zelensky",
           "value": -1,
           "category": "ukraine_context"
         }
@@ -1666,6 +1709,25 @@
           "keyword": "truce",
           "value": 4,
           "category": "deescalation"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Kremlin ready to drop demand on limits for Ukraine’s military, report says - The New Voice of Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmYyRGVRQU0yQmtfd2YtOE9WQmYxTmI4OUYxMmtLZmh2TDN5ZzVhZkJEZDNyUW1lN3NWS3J0VFQtUElKLWVfS0piRGIwVUIyQ2Fqc2JmbXEtVVNDa2NKLTdYY0g0NDhFSHgzYWtrNl91ZW80cllROEhtalJjVURTVjFTSnY2S2JPWEFuMlVSQlJRVkFFQzl6UnNvRWRXSG05Y19oMGdIZ9IBowFBVV95cUxPOENmNlZtZlF1YTB0LXVOcTBaQmUwWE0xT0hEVnRiazhELXI5am9VaFlKekVTYjVVdkdyRmlwMmFJaHFHSjAwdUUwOFZ5QWJha1JhWlA0TWU1b1M4RHNEV0NWWXYzaGZhaWVmb1ZrVFJZVDlQSEh6SU4zOVRXX3VyY2ZXbVFjbUgyMVVmN2RlWDJmN1FvNjJPbHlzVlBYeDVtTWk4?oc=5",
+      "published": "Tue, 15 Dec 2026 22:32:00 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "kremlin",
+          "value": -1,
+          "category": "russia_context"
         },
         {
           "keyword": "ukraine",
@@ -1718,25 +1780,6 @@
       ]
     },
     {
-      "title": "Kremlin ready to drop demand on limits for Ukraine’s military, report says - The New Voice of Ukraine",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmYyRGVRQU0yQmtfd2YtOE9WQmYxTmI4OUYxMmtLZmh2TDN5ZzVhZkJEZDNyUW1lN3NWS3J0VFQtUElKLWVfS0piRGIwVUIyQ2Fqc2JmbXEtVVNDa2NKLTdYY0g0NDhFSHgzYWtrNl91ZW80cllROEhtalJjVURTVjFTSnY2S2JPWEFuMlVSQlJRVkFFQzl6UnNvRWRXSG05Y19oMGdIZ9IBowFBVV95cUxPOENmNlZtZlF1YTB0LXVOcTBaQmUwWE0xT0hEVnRiazhELXI5am9VaFlKekVTYjVVdkdyRmlwMmFJaHFHSjAwdUUwOFZ5QWJha1JhWlA0TWU1b1M4RHNEV0NWWXYzaGZhaWVmb1ZrVFJZVDlQSEh6SU4zOVRXX3VyY2ZXbVFjbUgyMVVmN2RlWDJmN1FvNjJPbHlzVlBYeDVtTWk4?oc=5",
-      "published": "Tue, 15 Dec 2026 22:32:00 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
-      "matched_keywords": [
-        {
-          "keyword": "kremlin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
       "title": "Zelensky invites Trump to visit Ukraine to see what the people ‘really think’ - www.eastkilbridetoday.co.uk",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2JkeEFJeGdOOTVaNWZRbVQ0UkFwWnBXWUcxYnRyQUFFclg3cXQ4aG0yM2lfS2lLS1lZUEpPSl8wa2FlaGRIZWpva2E3ajZ6c2ZNUXZFSU1ndTdySXc2MW9zVVVFVzlhYkJiR3ZxcXBKd3lIa1kwakdZQ0N6bVktLXVZb1NRb2NodnUyWUpWeHo5UHpMV1YyUGV2N2R2YlhEd2RoYmNDejNhcXdqbEt5alQwcUR1SVd6S1dMWA?oc=5",
       "published": "Sat, 12 Dec 2026 09:11:54 GMT",
@@ -1750,134 +1793,6 @@
         },
         {
           "keyword": "zelensky",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Putin sends message directly to Brits as despot issues bombshell nuclear warning - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkIxdUVHNE1YWXhkMEM0TzRpNGNfTUwtcWtFd0otTE1SRy16c2VjbGYwbEpuSEJkQjMyN3B2MTVpRVJpcHY5a2NTd18tM3hmcFdWTkYxcENhSjk3X0I0UEFxMi1nRmwwZUMtOHc5dkRPX19pekdPRDlwZWNzMWF1NTU2b08?oc=5",
-      "published": "Thu, 10 Dec 2026 14:34:14 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -1,
-      "matched_keywords": [
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        }
-      ]
-    },
-    {
-      "title": "Russian scientists create miniature space rocket engine - Sharjah24",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45aFkzMkVwaHgtM3YxOTJ6NzJZbi1mTFBxUEYwSi1GWjEwNHhoamlPODFUaWE3akFuS21ITGV0R1JlM0pRMWxyR3pFc3VvaGxPUnFiUnZLZmVCUQ?oc=5",
-      "published": "Mon, 14 Dec 2026 19:26:32 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
-      "matched_keywords": [
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
-          "value": -1,
-          "category": "russia_context"
-        }
-      ]
-    },
-    {
-      "title": "No 10 insists no change in Ukraine position after Boris Johnson criticism - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZElBeXp5bVE0cUVrWnZ0aDFXQWFmdWc0cjBfelZybFd3ZTZ2OE0zVTJwVFlTRlpzUlY0SlhpNTFvWmFBNW1lOUxkWjBMdHBzUUE0aDNVS05PeU9nbVR6Wkp1NjAwaXp0aFptSkhGT3hUZEYzeHFZMDNqYWEwMExjOG1ObUR6WnRPSTUxR2J6WXE1OUU4bHh1amlPRGYyWU1oMEd6dFFCa1NEakVOVGxPVm02WktvbzNZb1BuTlJleUFDUQ?oc=5",
-      "published": "Mon, 14 Dec 2026 19:51:53 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -1,
-      "matched_keywords": [
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner swap of war, Russian state media says - AOL.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1BUSVJxNkpOM0phUGpQR25yUWJpeHFUSkVSZmF6TzIzSk5GaVpQVzVWX2dMOVBTNDdta1hEa2dTbEFTc3ZqZkVRVGZnLUJXX0VqREZ5WTBtYVk3Qm8xbEtqbGhmUkk0YjVDM0UzdGZ3eE9aRHAzNUw3dnNIc2VxOXRKS0xiX1h5MlJv?oc=5",
-      "published": "Tue, 15 Dec 2026 14:38:06 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
-      "matched_keywords": [
-        {
-          "keyword": "prisoner swap",
-          "value": 2,
-          "category": "deescalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "russia+ukraine",
-          "value": -1,
-          "category": "joint_conflict_context"
-        }
-      ]
-    },
-    {
-      "title": "Andy Burnham prepared for Putin confrontation at G20 - East London and West Essex Guardian",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjRZcHEwOVUya3B6TmhiSVNTbi1iNUt6VzUwak45d05xWHdiLUVHUVhtbjFvUnRLOFhpYUlPNFduVXhHLXloNVlSUExhMWI0b0RLTFhlTkNRQXlSNzRBRGh6V3ljVllwOFhtUlNoRzRxaFpObFZNM3ByLWZZNFppbkRhUjNENWFrRlVfY2VHbnBNbU1tX2VBWDhBeHYzaUoxRXFwTUhB?oc=5",
-      "published": "Sun, 13 Dec 2026 20:01:50 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -1,
-      "matched_keywords": [
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        }
-      ]
-    },
-    {
-      "title": "UK's Burnham vows to call out Putin over Ukraine at G20 - The Maitland Mercury",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmF0U2tUd3hmQ0RJUElBYS1LX3I1dFZnQmFPV2hOOXdMUFItNl9VYndKX0ZZZHNObTgtdFlTUkRjbGZCR3hOZkNZbGlWckJhWHJBZ2lqdDJUZzZHR3hwLVJCV0psT2gxcGhvRl9oMXAyNGFlSEhabGN3MFpDWUc2NU52Zl9VSEJXWlFLcVlDSGl3OVlXSXd1TEVhVWZpel9rVHNnd2hPTQ?oc=5",
-      "published": "Sun, 13 Dec 2026 20:53:02 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
-      "matched_keywords": [
-        {
-          "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Kallas in Skopje: Ukraine’s security is common concern - Cyprus Inform",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMV9maG8xR3ZBM3VIektzZXFvOVFqcGpBRkhfY1BGaUduams4TDVBN0Ntd3pOeHNBZGF4bUloTnNYT3h0WTdrVUxIQ1VJdU9Na2M0YkxTamJKalVZN1FKTXFWeFl0d1hhSE8wN0tXdmFWYjA3b0E3OEdGS2Jyc2NWQ2xXLXY0Y1pETlBBZ0ZMSHAtTWVaZHQzTjZheGNiX0JweGdBV2lWNjdQc3A5N04yVHlvbnNnQzh1cXc0TGpJVHZzZmptU0dwZGtLZ3FycEpZaVhhZW9td1N4VnRHbWNkQ09JMHk0THpB?oc=5",
-      "published": "Thu, 10 Dec 2026 12:40:06 GMT",
-      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -1,
-      "matched_keywords": [
-        {
-          "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
         }
@@ -1908,15 +1823,91 @@
       ]
     },
     {
-      "title": "Putin Denies Russia Invaded Ukraine at G20 Summit - BeritaJejaring.co.id",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zaW5mckFmcHJ0T3AzRXpVZ0V2a0J0UndrN0M4RUhwa1MwN0JwemJVa2tEdXNxS3BkY3VmZU8wUEVLNXlTeHJ4ZG0tbEZlZVN3Y3B3Z3NYMGRPUUM4ZlJ0X1Z6MXBwY1lkcVdhdTVIUms3Umc?oc=5",
-      "published": "Mon, 14 Dec 2026 19:59:00 GMT",
+      "title": "Russian scientists create miniature space rocket engine - Sharjah24",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45aFkzMkVwaHgtM3YxOTJ6NzJZbi1mTFBxUEYwSi1GWjEwNHhoamlPODFUaWE3akFuS21ITGV0R1JlM0pRMWxyR3pFc3VvaGxPUnFiUnZLZmVCUQ?oc=5",
+      "published": "Mon, 14 Dec 2026 19:26:32 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "russian",
+          "value": -1,
+          "category": "russia_context"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine's President Zelenskiy says he would step down if it meant Russia would end the war - The Citizen",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbU5QNGU4eTg5U3BCcGtmVTF6bmlPRTMzSjlVOUpaV1pyM1N0bVlVLW9oODIxYmw5ZlFEWjFMSjlCNGNiQVF1cHVHR3MzZmhLdkFjZmZzcktnRExNODF4Tkd4LWtOS09GNGdMM25RSXBOS3dqQ25DclJvSGpXbkw4a2JsWGZTZEJpWDhNS1NuZXJLQXRyVzN5UXZUZUdQb0paZnd4ZjR6ck5jTEJPcnFIM3dYd3FjQ3padEtuRUNtM3VOeFRETUQ1Z0hPRVZpR0RRcVl4YWJuMWlYRm9sTVZ1MVB6MFk2TUZRbGthLQ?oc=5",
+      "published": "Wed, 16 Dec 2026 14:34:01 GMT",
       "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -3,
       "matched_keywords": [
         {
-          "keyword": "summit",
-          "value": 1,
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "No 10 insists no change in Ukraine position after Boris Johnson criticism - www.eastkilbridetoday.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZElBeXp5bVE0cUVrWnZ0aDFXQWFmdWc0cjBfelZybFd3ZTZ2OE0zVTJwVFlTRlpzUlY0SlhpNTFvWmFBNW1lOUxkWjBMdHBzUUE0aDNVS05PeU9nbVR6Wkp1NjAwaXp0aFptSkhGT3hUZEYzeHFZMDNqYWEwMExjOG1ObUR6WnRPSTUxR2J6WXE1OUU4bHh1amlPRGYyWU1oMEd6dFFCa1NEakVOVGxPVm02WktvbzNZb1BuTlJleUFDUQ?oc=5",
+      "published": "Mon, 14 Dec 2026 19:51:53 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -1,
+      "matched_keywords": [
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - AOL.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3lQY05jaXF0dXUyZkwzV2EwdEdzWHQ0V1B6WmVuWVhxcUt3M2phT0NlclhuNmlUTUx6czNhOEt1aXBmdVJPN0VYT2hyYXZ1Zzk3NGx4NFpoQUJCc01LSEhRN2pkYlZuVU5NNk5UXzNsVk9ZTk4zU2xQMlRmR2RYY0tOU3Y5MEpC?oc=5",
+      "published": "Wed, 16 Dec 2026 10:07:05 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "zelensky",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner swap of war, Russian state media says - AOL.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1BUSVJxNkpOM0phUGpQR25yUWJpeHFUSkVSZmF6TzIzSk5GaVpQVzVWX2dMOVBTNDdta1hEa2dTbEFTc3ZqZkVRVGZnLUJXX0VqREZ5WTBtYVk3Qm8xbEtqbGhmUkk0YjVDM0UzdGZ3eE9aRHAzNUw3dnNIc2VxOXRKS0xiX1h5MlJv?oc=5",
+      "published": "Tue, 15 Dec 2026 14:38:06 GMT",
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "prisoner swap",
+          "value": 2,
           "category": "deescalation"
         },
         {
@@ -1925,7 +1916,7 @@
           "category": "russia_context"
         },
         {
-          "keyword": "putin",
+          "keyword": "russian",
           "value": -1,
           "category": "russia_context"
         },
@@ -2000,6 +1991,25 @@
       ]
     },
     {
+      "title": "Russia's armor keeps burning near Dobropillia. Putin reportedly still expects the Donbas to be his by June - Euromaidan Press",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORnlTd0VLYTRhN0hxMEhaUnRQN3JrcDNwWDBORzRqOGhLVkJTYzNfaDdJZ1VHVzltWm1ialhxczYxNWdLelJOSWhJOUdub2tuWFFTX05MRUE2SWZqa081b0Q4U2JQMkJTZ3RiRmtoNFZwVXRJTGo5VUo3ak9YdmRfZ2taN0xvNDAxTksyNmZpT3RzNmZ4d2RmdVY0ZjM5cVgtN2hDbEJLbWJSUDMtclNvV19tYnNPVzBIaFplTFN5dTZ2SVI0ME1hWHBoazlkM2toTWZtMDl1VkZzdF9K?oc=5",
+      "published": "Wed, 16 Dec 2026 13:27:57 GMT",
+      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        }
+      ]
+    },
+    {
       "title": "Donetsk | Facts, Region, & Occupation - Britannica",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CenNfZkN2RXFuVHlETGdTa1FRc3hwYkNNMkRXMHdrc21MaVBJOXNUX3B4bFRhZ0llaU1waHEzNllmMll5MmtXQWpySVpPUVl5NUY2RzNtSTJUdHc4?oc=5",
       "published": "Fri, 11 Dec 2026 08:00:00 GMT",
@@ -2019,33 +2029,14 @@
       ]
     },
     {
-      "title": "Putin is not backing down. He wants to seize the whole of Donbas - Defence24.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXRpank2THdjdk5CMnN2Y3FweTFnRVE2Y1Y3akZ3QXcxOEtaMmQzUEVEOGhoWnVYeGlWR2FPS1l6VzFxVjhjS1J6WHplSGNNckgwWHhQcS1JQlM4NFo1a01mcmhwa0J5WVliYUVjSG5rOVNsal9Cd2dVcEg2OHJfVHZ2VnNFS3d0a3dna1lFbHJfd3h1XzJwclV5SzNJQQ?oc=5",
-      "published": "Wed, 09 Dec 2026 13:30:00 GMT",
+      "title": "What does Putin want from NATO? A pullback from Eastern Europe and no Ukraine in the alliance - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2drMUkyS3dQVzBqUUk4dE1KVXhiWDVwdm9CMnBrV1hJMTl5eExQbWdaX3dfMnQ3V29EeXlfUWV4NURIWXo5Q2xEVGFRS0tSWVVmR1BTZ3FSVkFjLUlpMVI2VXlOZXlPVlQyUl9CWmtuU2RPSVhaN0dBeS1iNHIwNS16enlld1lUelJ3U2xVNjRHY3NHa1c3bjgtTDZDbUNpU2pRLV9FQXlwbGptOHdKNkRIc3RHdw?oc=5",
+      "published": "Sun, 13 Dec 2026 15:35:52 GMT",
       "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -1,
+      "score": -2,
       "matched_keywords": [
         {
           "keyword": "putin",
-          "value": -1,
-          "category": "russia_context"
-        }
-      ]
-    },
-    {
-      "title": "Russia advances in Kostiantynivka for the third time this month, though analysts say Ukraine is in its strongest position in years - Euromaidan Press",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSGhaRGpxdTZNZ2FJU2VGNUQxNmR5RjBRbHcxTmxMQ0Y3OUd0bVVEaXdNZDgxQnJsU1dsWUZoRUdOMEJYbWgzckQyT0RXdy1YOTIxYjRtX3JzOThwb1IxOWxTOTJlem9qRkVnQjRHdmEzTDNUZTZPUmVSbENzamRITTBFNEZWejJicVVyY0prSTlyY3lEZG11SlZZOGNBbXl3cENNeWt3eUZCUVR1YmxwR21sX0VuZGhyU3FUZElsN01vWGRKc1JSQ2REV2UxUHBCc1dyTXNGUXFvWFh4TmdRV05sSHdRMUVHNzl2b0Q5RFAzMGxhZ0dZU3RkSzVwQQ?oc=5",
-      "published": "Mon, 14 Dec 2026 08:32:54 GMT",
-      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -5,
-      "matched_keywords": [
-        {
-          "keyword": "advance",
-          "value": -2,
-          "category": "escalation"
-        },
-        {
-          "keyword": "russia",
           "value": -1,
           "category": "russia_context"
         },
@@ -2053,21 +2044,35 @@
           "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
-        },
-        {
-          "keyword": "russia+ukraine",
-          "value": -1,
-          "category": "joint_conflict_context"
         }
       ]
     },
     {
-      "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it. - The Japan Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0QzRWtTZjFIQzFacHBWTXo4UFVqeUlhR0pOMzE0NGx4RF9wd3p0WjZQc2VjR3JBRThVc1ZNcHZjbXFNU0xfX19yZkE5alNCdEx3Q3RBX1MyazJrcDJ6dzIwdlVVc3JOdjYtYXRJOEFqblRVOGlJUXluN1RSWVZHd3ZFanZhajd4?oc=5",
-      "published": "Sun, 13 Dec 2026 08:47:00 GMT",
+      "title": "Boiling Over in Ukraine - The American Conservative",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HNUNXUDdsSzNoQWtFR2RXNi1VQlNLRmNfTGt3Tjgxc0ZlRnRqYnZOcG5pMEZZU3VsV3NVU1lnQjVMWHdfRGZVX3BqYVJBOHF0dzByZm4wTVk1QWZrNUg0Zl9OZEdFN0Z1UzBseUt0SC15QQ?oc=5",
+      "published": "Wed, 16 Dec 2026 05:03:00 GMT",
       "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
+      "score": -1,
       "matched_keywords": [
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWZyaTRMeEppQ1Zud2dEY0xLN3paU3k3dFYzemRPRWRZVmJHOUpaTFVIRjhjQm1BeG5veHhKT1lNZWEwNWVXQ2JWakJSWWpfd0Fld0FyZmlubW5jc3d3UXc4aTZiUmQyRGhoTU5oTmRicF9oQ3Y5YzJkbVFzUEllSjVpdnlMMENfUS0wb3J4UWhhUkU?oc=5",
+      "published": "Thu, 10 Dec 2026 14:02:34 GMT",
+      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -4,
+      "matched_keywords": [
+        {
+          "keyword": "advance",
+          "value": -2,
+          "category": "escalation"
+        },
         {
           "keyword": "putin",
           "value": -1,
@@ -2105,11 +2110,11 @@
       ]
     },
     {
-      "title": "How Operation Whale sank Russia's territorial ambitions in Ukraine's south - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVNQUGtlYkxILVd2Q240d2EwVjFsRHBMNVJkWWs3V3NLZjUxX0hVMmlIaFV5dEVudUktNnB0R0lVeXA1a1FVMmoxZE1lQUswMmhhY1R1S3lsdWJOYU1aVlNGVnVmclZ3eWVINlY2NmpYN1VUSzNiYXZUb0ZIR2VEU2w1NFRQM3hnSE5majhEV096b2VNc0NseVR5UmVJUQ?oc=5",
-      "published": "Sun, 13 Dec 2026 14:33:41 GMT",
+      "title": "Ukraine does not believe Russia will stop at Donbas, Zelenskyy says - The New Voice of Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFRjYzV4czl0SW5OcC1ramI2d0NqWGF4SXgwTW5NR2owZEFTd28wbWlTUXJVTmpxZHdjR1g3Zm9sVklHNzZRZlVZNFNaa0hnWDVETnVhOVhvVG5Vb1pDbnFqWkNZa096Yk5zM0dIVFU0T2Z2aGJJSWNoV0h0a29YRVZjcUJnY3FlWjZHdnF4QdIBiwFBVV95cUxOeGdtV2xlM1ZzRDQ2UkNhaGdRV05pLUNoZ1N6VnpvRmdVRElCR09VMUFBRGRIaEk5YzEwdUs1N3pYYkt1VEFEZlN0SllGYlRjMnBfU0xQTjJVdlJQTzJHZjBoY1cteHpFVVlJOVlrdEt0UDlIVmpsQXlZWGNDR1NMOFZUYkxEVG11YnJN?oc=5",
+      "published": "Wed, 16 Dec 2026 15:09:00 GMT",
       "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -3,
+      "score": -4,
       "matched_keywords": [
         {
           "keyword": "russia",
@@ -2122,9 +2127,33 @@
           "category": "ukraine_context"
         },
         {
+          "keyword": "zelensky",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
           "keyword": "russia+ukraine",
           "value": -1,
           "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it. - The Japan Times",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0QzRWtTZjFIQzFacHBWTXo4UFVqeUlhR0pOMzE0NGx4RF9wd3p0WjZQc2VjR3JBRThVc1ZNcHZjbXFNU0xfX19yZkE5alNCdEx3Q3RBX1MyazJrcDJ6dzIwdlVVc3JOdjYtYXRJOEFqblRVOGlJUXluN1RSWVZHd3ZFanZhajd4?oc=5",
+      "published": "Sun, 13 Dec 2026 08:47:00 GMT",
+      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -2,
+      "matched_keywords": [
+        {
+          "keyword": "putin",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
         }
       ]
     },
@@ -2201,6 +2230,35 @@
       ]
     },
     {
+      "title": "Russia advances in Kostiantynivka for the third time this month, though analysts say Ukraine is in its strongest position in years - Euromaidan Press",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSGhaRGpxdTZNZ2FJU2VGNUQxNmR5RjBRbHcxTmxMQ0Y3OUd0bVVEaXdNZDgxQnJsU1dsWUZoRUdOMEJYbWgzckQyT0RXdy1YOTIxYjRtX3JzOThwb1IxOWxTOTJlem9qRkVnQjRHdmEzTDNUZTZPUmVSbENzamRITTBFNEZWejJicVVyY0prSTlyY3lEZG11SlZZOGNBbXl3cENNeWt3eUZCUVR1YmxwR21sX0VuZGhyU3FUZElsN01vWGRKc1JSQ2REV2UxUHBCc1dyTXNGUXFvWFh4TmdRV05sSHdRMUVHNzl2b0Q5RFAzMGxhZ0dZU3RkSzVwQQ?oc=5",
+      "published": "Mon, 14 Dec 2026 08:32:54 GMT",
+      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -5,
+      "matched_keywords": [
+        {
+          "keyword": "advance",
+          "value": -2,
+          "category": "escalation"
+        },
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
       "title": "Khartsyzsk - Britannica",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCZTJHZ1gyck9uVUFUT1BJTVZSd0VmRnJYcmhXRVY3eU1CR0NQWVcyOVBlUFJGTlpsTDk5NkhRa2pGbkhrd1NxaFRubExtcFpEeW44WVdB?oc=5",
       "published": "Thu, 10 Dec 2026 14:46:00 GMT",
@@ -2209,19 +2267,14 @@
       "matched_keywords": []
     },
     {
-      "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - Nilepost",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUdkZWYyY1V4LU1LN2UwZzhFTFFrd3FSUUJydnpzRkFNMnZ0eVoweVRtS3lxUDBtY1BKal9qU2FNVEdQb09ZV0ZDcjFjRDRiaHZlU3prSmN3bWlwZmFBbExyYVVCa1ZRc0NLUlRDSWFHSnlaWTRGSEQ2TU94WEw4STc2M1djWkQzR19wZXRVSzVORVlWa0ZJQm5USUVteUR0cWJhem90dlFVMEd1aUHSAbYBQVVfeXFMTWF1OXJhNThQZmgwOXpfYk5RUjUtQVNNejBZbkdqVGNaUnNiYkY4SV9jazV6d3hFZmZLX3duYWtaRldvakFMZTNwTFBNTjVJSFZDLXNkMTBCbzY1LVZ5UmxrdzRwSkctUEE3cUZDei1kVkVBTWNjNlF4U2dvQThFUWVqR1Z5QXZxUmcxbkQ5Rm9CN2pqVHJqRWVBdFdaUGRQTVdQczlTcm9SSmtWcHdIX2xLSHZud0E?oc=5",
-      "published": "Thu, 10 Dec 2026 13:02:02 GMT",
+      "title": "How Operation Whale sank Russia's territorial ambitions in Ukraine's south - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVNQUGtlYkxILVd2Q240d2EwVjFsRHBMNVJkWWs3V3NLZjUxX0hVMmlIaFV5dEVudUktNnB0R0lVeXA1a1FVMmoxZE1lQUswMmhhY1R1S3lsdWJOYU1aVlNGVnVmclZ3eWVINlY2NmpYN1VUSzNiYXZUb0ZIR2VEU2w1NFRQM3hnSE5majhEV096b2VNc0NseVR5UmVJUQ?oc=5",
+      "published": "Sun, 13 Dec 2026 14:33:41 GMT",
       "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -4,
+      "score": -3,
       "matched_keywords": [
         {
-          "keyword": "advance",
-          "value": -2,
-          "category": "escalation"
-        },
-        {
-          "keyword": "putin",
+          "keyword": "russia",
           "value": -1,
           "category": "russia_context"
         },
@@ -2229,30 +2282,11 @@
           "keyword": "ukraine",
           "value": -1,
           "category": "ukraine_context"
-        }
-      ]
-    },
-    {
-      "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference - AOL.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSS1qNTdJYy1QNVNteFc4NHRQTEt6ckFlbHhvdmsyYlV4U0QtUlZ4WUItTVQ4TUEtRVRKQ3gwMnpBSHBXcUd6MzlDbnVUQXNoc3lvTkc5dWdwZGdEb3VsNDI2NmpsVEIyekFwRWkzeFNyR25Yc0Y3X0Z5X3NBNGdXOWdSaXhUX29acHc?oc=5",
-      "published": "Thu, 10 Dec 2026 07:00:00 GMT",
-      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -4,
-      "matched_keywords": [
-        {
-          "keyword": "advance",
-          "value": -2,
-          "category": "escalation"
         },
         {
-          "keyword": "putin",
+          "keyword": "russia+ukraine",
           "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
+          "category": "joint_conflict_context"
         }
       ]
     },
@@ -2290,9 +2324,9 @@
       ]
     },
     {
-      "title": "Ukraine-Russia war news today: Kyiv car bomb kills general, 3 others; 20 killed in missile strike on bus - ABC7 Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzVsLVJMVUdCX3Fja1AySFRKYUR5aGNhRmN6WUEyQmRFYWN4ZEdIRHZZcGtVQTFNWFkzMW5MU2FNTUdDT3RBelEzVU42RW1IUEZ6c0ZvQlMzNWRaakVBbnhmUThKTnc0cXd2M3gxVmZFZW93VGpVWVBjUkVnMjhpU2hjeTZoRGxYbUxVMHdZYnp4a0RPbGNQQ1RTZi1qN25zdlRCYzQ0cVlGbmg1cDQ4cFQ4Ty00R0xWdGZOdktkSzl3MjIzNVHSAcsBQVVfeXFMUEY1d0VsN2I0Ty1XSWJUcHF5S2tVbFZ1WExhZERrSERRVmRzMGcybU1fdEZtd2ZaQ2NQVGduN2ZZazIzeTFMeXhJUE5IUUdrS3lvXzlQb2hRWUJNTThGSTd1MzVkOGt1NlA4WEdnS01iRW9iMGVHOVBDbFh3S3FZS3B0MU9PWDNWRGFXemZjckdBMVZwN1o0UWprYU5RbGpodWJkU1N1TEJVNWRtMnY0WS1vb2QzeElRXzQtdGo5T2JmZXdJbkRQUEhPdTg?oc=5",
-      "published": "Fri, 11 Dec 2026 18:40:41 GMT",
+      "title": "Ukraine-Russia war news today: Kyiv car bomb kills general, 3 others; 20 killed in missile strike on bus - ABC11 News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV2Q5QlFrU2t1Q09Sb19GWS0tenR5ZjVNUGdXeTB1bDg0dGEwZWgwZEs0UzBrRG5XWURLZmNCOUk0VWd1Y0FjSFo0YUtaMUdrdVFkeHBVSFZXUzJ3SXR6UU1ZNldHdC03N3Q2Rm4zcUhnbWFLVDg2Q0FVWFY3YTZnTl9qZ1pJSjhUOFhZNGhYUkRRR1gwVXZGQ0Fwei1GOEgtdVYza0lsR0I1QUYzVVJjeE1PQ29wV1A3VVRvUzNaRVNRalZZeFc0OTBYRDbSAcwBQVVfeXFMUFdkOUJRa1NrdUNPUm9fRlktLXp0eWY1TVBnV3kwdWw4NHRhMGVoMGRLNFMwa0RuV1lES2ZjQjlJNFVndWNBY0haNGFLWjFHa3VRZHhwVUhWV1Myd0l0elFNWTZXR3QtNzd0NkZuM3FIZ21hS1Q4NkNBVVhWN2E2Z05famdaSUo4VDhYWTRoWFJEUUdYMFV2RkNBcHotRjhILXVWM2tJbEdCNUFGM1VSY3hNT0NvcFdQN1VUb1MzWkVTUWpWWXhXNDkwWEQ2?oc=5",
+      "published": "Fri, 11 Dec 2026 18:36:07 GMT",
       "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -13,
       "matched_keywords": [
@@ -2384,8 +2418,8 @@
     },
     {
       "title": "Putin says Ukraine war will end only once Russia captures eastern Ukrainian region - Good Morning America",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYWNlTkFJNkZFQVVEQkdSMVFNV3ZRWWFYVkhxNWZjc2Z1VnBaR195dkgyeTFyLXRnbi15M3l1Q3FSWkE2UFlXc0VZRUJ0TGc4YzFGcXRJMEdXbXA0bGRNdUpocE1PWmU5RmdORVo1MnZOWXMwbGpBWkZiMEtlcGdaTGZGeWRlNVRfZTR0WWxhS3BWc3NWVnVWVkU1X3VKM25KaWVZN1drRFFqRUhKbW1feG1Da9IBswFBVV95cUxOYWNlTkFJNkZFQVVEQkdSMVFNV3ZRWWFYVkhxNWZjc2Z1VnBaR195dkgyeTFyLXRnbi15M3l1Q3FSWkE2UFlXc0VZRUJ0TGc4YzFGcXRJMEdXbXA0bGRNdUpocE1PWmU5RmdORVo1MnZOWXMwbGpBWkZiMEtlcGdaTGZGeWRlNVRfZTR0WWxhS3BWc3NWVnVWVkU1X3VKM25KaWVZN1drRFFqRUhKbW1feG1Daw?oc=5",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjdiMllEc1Nib1BnalN3YnJZWkR6VnZ1MXJGX1RfMHE2UlVLX2lSRVlXbjdsYzFiZ1lFTEhqS3l4RXBpU3EyUlpBQS1WVzF2ZWt4cXcxS1dOUHRoaFpIaHF0QlFERHhDYzlqMGljUTdaUi1wSkppc0RrUGJSczBBZjl4T21VOUM3ejNkX2pHY0cwOG1iQkpwTnRfbl9yWmlLZEZWYzE0N0RtZEU4d3fSAbMBQVVfeXFMTmFjZU5BSTZGRUFVREJHUjFRTVd2UVlhWFZIcTVmY3NmdVZwWkdfeXZIMnkxci10Z24teTN5dUNxUlpBNlBZV3NFWUVCdExnOGMxRnF0STBHV21wNGxkTXVKaHBNT1plOUZnTkVaNTJ2TllzMGxqQVpGYjBLZXBnWkxmRnlkZTVUX2U0dFlsYUtwVnNzVlZ1VlZFNV91SjNuSmllWTdXa0RRakVISm1tX3htQ2s?oc=5",
+      "published": "Thu, 10 Dec 2026 14:57:00 GMT",
       "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
       "score": -5,
       "matched_keywords": [
@@ -2417,26 +2451,21 @@
       ]
     },
     {
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap - WSOC TV",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHdJcG9kVm5PM0NMVEE5aTJyaHJpMktuX29NTW8zVGl1ZlYwTFNRb3Z2SllIa0J1X3ktaU90Rm1PUTc0WlhrM2M0R3hrWGJoVkN6bi1jUW9GZHRoYksyOXJ0TjVDSUtVZUZBdmZPMkU1U3pvR3hYNHJWcC1ndElKVDJYeWRqZ03SAZsBQVVfeXFMT1dhV1Fmd2hnSXVUQmZCaElDQjQ2UEM2VHhVQWFDX3FHOFVqaEpPQzdxM0MtZkJkZFduelBPZ0liNmhiVTBUa1gzajUwUUx5OF9mMV9vYmZDY1JsQ2d5c3NtdUZNejJDWnQxaG9POXdueHhrVURxeV9mb05QcWNGeTdMMHBxVjlKWWpHWFQwcDZDSmhaM1BuMXFmX3c?oc=5",
-      "published": "Tue, 15 Dec 2026 17:47:08 GMT",
+      "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander - WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUdYb214RnpacHdDLS1rLWxEQ0xHY3hfN0JCWTlJSXlubTY2UHFrQ2tDajYzV240dDhkWlVKdm5VclhqaWhpaTRndEluRjB0Z0VvMjFMWHhHTWQwMU9FRTZIeDZVUEl0R2JvZGo5SEN5WXhhc3liZF9UWFZyUlFrZDE5OFFsNElnVTJkTDBvX1hQWk1pVERZVFBsVlNvdUdfVzFhMzVCVHNIU00?oc=5",
+      "published": "Fri, 11 Dec 2026 11:20:07 GMT",
       "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -3,
+      "score": -2,
       "matched_keywords": [
         {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "ukraine",
+          "keyword": "ukrainian",
           "value": -1,
           "category": "ukraine_context"
         },
         {
-          "keyword": "russia+ukraine",
+          "keyword": "kyiv",
           "value": -1,
-          "category": "joint_conflict_context"
+          "category": "ukraine_context"
         }
       ]
     },
@@ -2475,68 +2504,19 @@
       ]
     },
     {
-      "title": "A deadly Russian strike hits Ukraine’s Kyiv region after a 16-missile barrage, officials say - WAVY.com",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYXZiSjkydWdDaTZTZUdhSEhKWHNFRmRQSlBFNWhSZFI5ZXBoTS1DMS1FTjd1c3NLV0lzMWNvUDFvRmdHbHVYdUlxWGJSbW5OdWpHMnpkaFBRYU9Hd0YtaWs5ZEJtZXBxN0NVWTJneUtyTTJOcDl1MWJ5eEhCcTRGUVdQZmNBWXNzYjB1djU3bzdJRjFNLVNtZ3JEZmx1dmxkLTREU19DSnIyWE1KR2Nrazh6eUdzUmF3bXo4N1k0LWRuOEd6U1JOMjJrNi1tdFRLMVAtZXRwcHowWW5BRG5ZUNIB4AFBVV95cUxPYXZiSjkydWdDaTZTZUdhSEhKWHNFRmRQSlBFNWhSZFI5ZXBoTS1DMS1FTjd1c3NLV0lzMWNvUDFvRmdHbHVYdUlxWGJSbW5OdWpHMnpkaFBRYU9Hd0YtaWs5ZEJtZXBxN0NVWTJneUtyTTJOcDl1MWJ5eEhCcTRGUVdQZmNBWXNzYjB1djU3bzdJRjFNLVNtZ3JEZmx1dmxkLTREU19DSnIyWE1KR2Nrazh6eUdzUmF3bXo4N1k0LWRuOEd6U1JOMjJrNi1tdFRLMVAtZXRwcHowWW5BRG5ZUA?oc=5",
-      "published": "Fri, 11 Dec 2026 06:20:09 GMT",
+      "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it. - The Japan Times",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0QzRWtTZjFIQzFacHBWTXo4UFVqeUlhR0pOMzE0NGx4RF9wd3p0WjZQc2VjR3JBRThVc1ZNcHZjbXFNU0xfX19yZkE5alNCdEx3Q3RBX1MyazJrcDJ6dzIwdlVVc3JOdjYtYXRJOEFqblRVOGlJUXluN1RSWVZHd3ZFanZhajd4?oc=5",
+      "published": "Sun, 13 Dec 2026 08:47:00 GMT",
       "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -14,
+      "score": -2,
       "matched_keywords": [
         {
-          "keyword": "missile",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "strike",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "dead",
-          "value": -3,
-          "category": "escalation"
-        },
-        {
-          "keyword": "russia",
-          "value": -1,
-          "category": "russia_context"
-        },
-        {
-          "keyword": "russian",
+          "keyword": "putin",
           "value": -1,
           "category": "russia_context"
         },
         {
           "keyword": "ukraine",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "kyiv",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "russia+ukraine",
-          "value": -1,
-          "category": "joint_conflict_context"
-        }
-      ]
-    },
-    {
-      "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander - Fox 59",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV1ZLR2QxdzdDdlVvVTluQUtvMjgzLVVxNmpwNXg2YjgxYnVrUWhMY2lvTWd5WThBZlJjUkgwTEhtUExfbmVXSy1SZkpzeW5ycTFuOElZa0Q2NXlBdEFuVzhVNTVSOUtXc1c1OUtFZmQwT3JqUVRXdXllbHN1aHhHZDRvSzE0MFFfNnpkNzJaaHNCcy1qSFd2empiQmRUd3FCMHNyLXY3S3Yta0NHc2pBS21lOTR0blNxZk11MlJFcXY4Y29QMm9jVTdBSVQ5TVE2Z0lLYmVNSlBoT05kTDBIZ0lsYkhoTjBF0gHoAUFVX3lxTE1XVktHZDF3N0N2VW9VOW5BS28yODMtVXE2anA1eDZiODFidWtRaExjaW9NZ3lZOEFmUmNSSDBMSG1QTF9uZVdLLVJmSnN5bnJxMW44SVlrRDY1eUF0QW5XOFU1NVI5S1dzVzU5S0VmZDBPcmpRVFd1eWVsc3VoeEdkNG9LMTQwUV82emQ3Mlpoc0JzLWpIV3Z6amJCZFR3cUIwc3ItdjdLdi1rQ0dzakFLbWU5NHRuU3FmTXUyUkVxdjhjb1Ayb2NVN0FJVDlNUTZnSUtiZU1KUGhPTmRMMEhnSWxiSGhOMEU?oc=5",
-      "published": "Fri, 11 Dec 2026 08:46:26 GMT",
-      "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -2,
-      "matched_keywords": [
-        {
-          "keyword": "ukrainian",
-          "value": -1,
-          "category": "ukraine_context"
-        },
-        {
-          "keyword": "kyiv",
           "value": -1,
           "category": "ukraine_context"
         }
@@ -2586,6 +2566,30 @@
       ]
     },
     {
+      "title": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange - East Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajVIdkhmNjdIZjZJSUloVld2ZG56a3MxdUYydjFmRVRUdlUxQ1ktSUNwb3ZoMWhja0RyRDVNQmJ6cjVSdno0ZlVEUFlfUXB6Q0ZsRzM3UUVCQUlOMDJwRW5Rc1dIUUE3UkFabU5wSmtzQmwybEdDRGg1UUd0RUJGblVzeHZQOHhPSWRkSGpiVQ?oc=5",
+      "published": "Wed, 16 Dec 2026 12:31:34 GMT",
+      "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -3,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
       "title": "Hundreds of prisoners of war exchanged by Russia and Ukraine - www.eastkilbridetoday.co.uk",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHRiUVY3dUtnR0QwLUpDSEhRYmFUTkRFZDJLUjU3NzJoTi1SWngtb0gxcnZ6Sm5qdEotdUdDcTFUd1hxZl9QdGQ0Rzl3ODVrODdocG5CbEk5ZW1FT1lrUmlOV2xNRTN5TFI3YUM1a0ZTc3o2U2R4bGN0SXJnc0tKdGpGdTFMd085S3I0MGxNeHoySDlfV3V4QjVlbHhJNG5mS2JNTXhmSlE1Zmc?oc=5",
       "published": "Tue, 15 Dec 2026 21:41:52 GMT",
@@ -2610,16 +2614,26 @@
       ]
     },
     {
-      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal’ - WITN",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZzZtdS1NT090cUJ2Q0RtWFdiN04xYUFJWndzQzE3OWI3Yk1fb3NKMjdaV0FvRkR3X3V0UUdFc0dsS0Y4Y3BZYzVFcWxHS0J2T3h3bF9PeFQ4LVhLM2w4UEVDS3BYVUJxN09wX2FJTXlfNW9US2Y2ZVF6Q2U0MlRYZkZLUkxGWnUtaDVtYnByUlM0MERrdFJsY0ZmX2ozcGdLMUtOWkdmLVBCMnR4M3lSVnhBbWl5c1BnTDR3eGYtekpHeWZQaXhUd2V30gHKAUFVX3lxTE9nNm11LU1PT3RxQnZDRG1YV2I3TjFhQUlad3NDMTc5YjdiTV9vc0oyN1pXQW9GRHdfdXRRR0VzR2xLRjhjcFljNUVxbEdLQnZPeHdsX094VDgtWEszbDhQRUNLcFhVQnE3T3BfYUlNeV81b1RLZjZlUXpDZTQyVFhmRktSTEZadS1oNW1icHJSUzQwRGt0UmxjRmZfajNwZ0sxS05aR2YtUEIydHgzeVJWeEFtaXlzUGdMNHd4Zi16Skd5ZlBpeFR3ZXc?oc=5",
-      "published": "Sun, 13 Dec 2026 12:46:00 GMT",
+      "title": "A deadly Russian strike hits Ukraine's Kyiv region after a 16-missile barrage, officials say - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFRkbXp0U3BYTnlZMnJBMkJNWUw3VHNpTzUwcVFqODlPMUwycWdzbGszUkd5VS1fTlBCVmpYMk1rMkpmMWxmM0NjWVppR1A4WExGRUYwSExOX3N0Nm16MEtPWUNZTXlHNEJra3h4YTdrZmhnUHBkY2dWV21VVVhUQ2MzNndwN1VLRlpIVlhVOGp3V1k?oc=5",
+      "published": "Fri, 11 Dec 2026 11:20:00 GMT",
       "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": 0,
+      "score": -14,
       "matched_keywords": [
         {
-          "keyword": "deal",
-          "value": 2,
-          "category": "deescalation"
+          "keyword": "missile",
+          "value": -3,
+          "category": "escalation"
+        },
+        {
+          "keyword": "strike",
+          "value": -3,
+          "category": "escalation"
+        },
+        {
+          "keyword": "dead",
+          "value": -3,
+          "category": "escalation"
         },
         {
           "keyword": "russia",
@@ -2627,23 +2641,92 @@
           "category": "russia_context"
         },
         {
+          "keyword": "russian",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "kyiv",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "Zelensky says Russia has fired 16 ballistic missiles at Kyiv and Dnipro – targeting civilians - Newswav",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFZvMzVYZmFpWUFxZ1FsN0FPaDFXVGVkeFRYZzJuWVl2YzNNNGFLbUZoYTZSWW5wREE0UHJMYTJqMWRxcENja1FsT2g3TUZxSWxCcnBVSVUxU0xhUUdRR01IM1NydDVSaHJCay0xVV9iOHdwUWMyVS1idXNLeHVDZlk2NS1JdWowVmMwWWdWejQwWWtrRjZwV0d1dFpmU1ZuSDA4emlhUUJrNGRDT2d1YTl4YVNyeUk?oc=5",
+      "published": "Fri, 11 Dec 2026 09:08:30 GMT",
+      "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -10,
+      "matched_keywords": [
+        {
+          "keyword": "missile",
+          "value": -3,
+          "category": "escalation"
+        },
+        {
+          "keyword": "missiles",
+          "value": -3,
+          "category": "escalation"
+        },
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "kyiv",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
           "keyword": "zelensky",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "dnipro",
           "value": -1,
           "category": "ukraine_context"
         }
       ]
     },
     {
-      "title": "Car bombing in central Kyiv kills four including senior military commander - www.eastkilbridetoday.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZURiZ3p1RzR5NXBuRFROLU50a21kZWJsTWxvMjN1N21oaE5Ic0JxLTNuTjBmcXlDbE51S0VPTjlxSVVjMHZXNUc2UDNYTy05QnRqcnJ2clJCanFTTUxEMnBySDdpblV0Y2JqYTlxcWpCbnpQa1AwalpCZFNJdk1uMlIwVDBuNElDbWxQbVRlT0F0OTVKamk5U2V2cC1qMUwzQ1NvbEhheXpybWZ3TzVsM0tRaFMxbm5yb21mNnpCLXpRYk5rNHdLbUJMSQ?oc=5",
-      "published": "Fri, 11 Dec 2026 13:44:18 GMT",
+      "title": "Kyiv missile strike kills seven as Zelenskiy accuses Moscow of undermining peace - Plataforma Media",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeTFvTWotLVRfNjd2RUdJQm44TEdheHFncWJKc2l6VENWS2tJeGpCOHJSTmNHcEsxbnpiaDk2a2lrUEFzSnUyZlp4dlI1akp4M29xOUg1a0t3UnpOYnB4eXVqUzRCRHduY1FHSkJlbG9TR2lYSEhMZjMwM0preDR1Tkx4dmxrM2wxa01IRFk5UVpuQWl5d3VJRFpnYnFLTHcta0xqUUVCU0hIdGhxcGhGdWR1eVR5SjZrdHRsTmx4VkZqTUpWaGc?oc=5",
+      "published": "Wed, 16 Dec 2026 11:22:55 GMT",
       "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -4,
+      "score": -5,
       "matched_keywords": [
         {
-          "keyword": "bombing",
+          "keyword": "missile",
           "value": -3,
           "category": "escalation"
+        },
+        {
+          "keyword": "strike",
+          "value": -3,
+          "category": "escalation"
+        },
+        {
+          "keyword": "peace",
+          "value": 3,
+          "category": "deescalation"
+        },
+        {
+          "keyword": "moscow",
+          "value": -1,
+          "category": "russia_context"
         },
         {
           "keyword": "kyiv",
@@ -2653,11 +2736,40 @@
       ]
     },
     {
-      "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts - The Straits Times",
+      "title": "Russia and Ukraine swap 502 prisoners on each side, Moscow officials say - East Lothian Courier",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUxTRUJRbENSREstZTBqTXY5Q3piVm9Iak5uTTFjWkJ6aEJpeWlrUllHN1U4MXBpNUtjbTVyY0NfM3B1NWJBRExGTkNKRHdxaVNKYUVldWRVaUVPWGxNdHp1azltN1VSVUs0ZFBLUXZ4N3l6OWJZVmJzN0Q3eHBiU2thWFNDMklBMkFTb2FjTG96aTRYRmlYRDFzT3FtbnVMNlZZTnA5aW1JTnRyZXhpUGJtWVpSd1dYWHc?oc=5",
+      "published": "Wed, 16 Dec 2026 14:50:21 GMT",
+      "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -4,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "moscow",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "Russian missile attack kills 7 in Kyiv, Zelensky says Moscow hurting peace efforts - The Straits Times",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUFyVHZZdHRNYUh1a2s5eF9Jajh4VUdNZVR0bUJsT2lhMkIxWHBmZjNlUXZJbjdHcVJjMnN6QTBzU0ctS05HTjlJb3F4eW1JUi1VMExRdXRFenoya0pySnF6b1pHbFBBZW1uOVM3cGxiY2gxLXdneHd6eVdxQkRvam1sNUF6dDhnV1g0NHBsMFNyVlRvQVRCR3FTMTd0cEJOZEdGOS0tR3lWaDFWekU5QjBR?oc=5",
       "published": "Tue, 15 Dec 2026 20:14:00 GMT",
       "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
-      "score": -7,
+      "score": -8,
       "matched_keywords": [
         {
           "keyword": "missile",
@@ -2688,6 +2800,78 @@
           "keyword": "moscow",
           "value": -1,
           "category": "russia_context"
+        },
+        {
+          "keyword": "kyiv",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "zelensky",
+          "value": -1,
+          "category": "ukraine_context"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine's President Zelenskiy says he would step down if it meant Russia would end the war - The Citizen",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbU5QNGU4eTg5U3BCcGtmVTF6bmlPRTMzSjlVOUpaV1pyM1N0bVlVLW9oODIxYmw5ZlFEWjFMSjlCNGNiQVF1cHVHR3MzZmhLdkFjZmZzcktnRExNODF4Tkd4LWtOS09GNGdMM25RSXBOS3dqQ25DclJvSGpXbkw4a2JsWGZTZEJpWDhNS1NuZXJLQXRyVzN5UXZUZUdQb0paZnd4ZjR6ck5jTEJPcnFIM3dYd3FjQ3padEtuRUNtM3VOeFRETUQ1Z0hPRVZpR0RRcVl4YWJuMWlYRm9sTVZ1MVB6MFk2TUZRbGthLQ?oc=5",
+      "published": "Wed, 16 Dec 2026 14:34:01 GMT",
+      "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -3,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "Witkoff and Kushner arrive in Belarus for major Russia-Ukraine prisoner exchange - East Lothian Courier",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDE0c21iMnRZcEs2WEl4ZVFqNmY0eW5RRDlxbkF5aWFaNFpDUUQ0UVNOREY3TjZiWWNUbkNBX29VRGtTQXV1YXQ4cVdad28wVUYtSnFqRVVqY1VLdjJQOENzbHdvNHFNMGZZUU9iNUxnT3BySmpZT1h4VW9rczVpT3BIVHIybkdoOE1mQVhuU3pXVTcxWFlPMzduME5SR1E5NFItbzZERTV6ekJQS1ZvZ3VieUtiTExyRVVkYWIwdTQwVzNSTzk4?oc=5",
+      "published": "Wed, 16 Dec 2026 09:24:52 GMT",
+      "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -3,
+      "matched_keywords": [
+        {
+          "keyword": "russia",
+          "value": -1,
+          "category": "russia_context"
+        },
+        {
+          "keyword": "ukraine",
+          "value": -1,
+          "category": "ukraine_context"
+        },
+        {
+          "keyword": "russia+ukraine",
+          "value": -1,
+          "category": "joint_conflict_context"
+        }
+      ]
+    },
+    {
+      "title": "Car bombing in central Kyiv kills four including senior military commander - Clacton Gazette",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRlRtZHlOR1lsd2tSc3N6R19qUjQyVVh2Z0F3Y0w5eUw1Tjd2YU1tSmFoazk0QVhuQk1EOEJWMGh1U1pocVhvMm1namhXdVNjWFlCVjlrSGlyQnJxX0p2b2VsNnVOSWV4THFPZlZuZmZlbFU3d0NOdFg2SEZMNHF0YUVkODdoYmZERWpla0RSS2VwaDE3al96cjZ6OUJRUWY5eHVYcDhmV1R5OHM4RmM3d21hMGc2SVRfM3dhTENMTFBNbjhIQ0kxTnBiR0ExN3RZWUhQZA?oc=5",
+      "published": "Fri, 11 Dec 2026 15:41:59 GMT",
+      "source": "\"kyiv moscow war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News",
+      "score": -4,
+      "matched_keywords": [
+        {
+          "keyword": "bombing",
+          "value": -3,
+          "category": "escalation"
         },
         {
           "keyword": "kyiv",
