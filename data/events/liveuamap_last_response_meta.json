@@ -1,15 +1,15 @@
 {
   "status_code": 200,
-  "url": "https://a.liveuamap.com/api?a=mpts&resid=3&time=1797596001&count=50&key=d95ff061bac14ad76aa4dba6450059ea",
+  "url": "https://a.liveuamap.com/api?a=mpts&resid=3&time=1797630124&count=50&key=d95ff061bac14ad76aa4dba6450059ea",
   "content_type": "application/json; charset=UTF-8",
   "headers": {
-    "Date": "Fri, 18 Dec 2026 12:13:21 GMT",
+    "Date": "Fri, 18 Dec 2026 21:42:05 GMT",
     "Content-Type": "application/json; charset=UTF-8",
     "Transfer-Encoding": "chunked",
     "Connection": "keep-alive",
     "Server": "cloudflare",
     "Vary": "Accept-Encoding",
-    "Set-Cookie": "PHPSESSID=a0e8fdd3a00efa76a195374c8e7f6ff7; path=/; domain=.liveuamap.com",
+    "Set-Cookie": "PHPSESSID=9210ce4311741e888d3bf0777511319e; path=/; domain=.liveuamap.com",
     "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
     "Cache-Control": "no-store, no-cache, must-revalidate",
     "Pragma": "no-cache",
@@ -19,7 +19,7 @@
     "Referrer-Policy": "strict-origin-when-cross-origin",
     "Content-Encoding": "gzip",
     "cf-cache-status": "DYNAMIC",
-    "CF-RAY": "a6be14bf1d5ee02b-MSP"
+    "CF-RAY": "a6c155d8ea5554d9-IAD"
   },
-  "saved_at": "2026-12-18T12:13:21.585177"
+  "saved_at": "2026-12-18T21:42:05.342349"
 }
