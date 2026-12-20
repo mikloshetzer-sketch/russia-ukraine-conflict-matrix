@@ -1,49 +1,130 @@
 {
-  "report_date": "2026-12-19",
-  "created_at": "2026-12-19T11:06:13.351807",
-  "article_count": 0,
-  "total_score": 0,
-  "conflict_index": 0.0,
-  "assessment": "vegyes / instabil",
-  "assessment_raw": "mixed / unstable",
-  "trajectory": "javuló",
-  "outlook": "vegyes, instabil környezet",
-  "commentary": "A mai összkép alapján a konfliktus médiás értékelése: vegyes / instabil. A napi információs környezet vegyes képet mutat, vagyis a katonai és a politikai-diplomáciai jelzések egyszerre maradtak jelen. A rövid távú pálya inkább enyhébb vagy javuló irányt jelez. A külső fronthelyzeti adatok ezt részben operatív oldalról is alátámasztják. Az ukrán operatív források alapján a drón- és csapásjellegű aktivitás továbbra is meghatározó maradt.",
-  "top_escalation_signals": [],
-  "top_diplomatic_signals": [],
-  "key_headlines": [],
-  "external_operational_summary": "A külső fronthelyzeti becslés szerint az orosz ellenőrzés alatt álló terület nagysága megközelítőleg 117 134,27 km². Napi összevetésben a változás 4,11 km² volt, ami orosz területszerzés irányába mutat. Heti távlatban a változás 9,33 km², ami orosz területszerzés képet jelez. A napi térképi dinamika alapján a legfontosabb előretörési irány Bakhmut térségében jelent meg. A dróntevékenység továbbra is jelentős, az elmúlt hét napban 0 UAV-eseményt rögzítettek.",
-  "external_change_summary": "A változásjelző réteg a 2026-12-18 és 2026-12-19 közötti elmozdulásokat mutatja. Az előretöréshez köthető fő súlypont koordinátája hozzávetőleg 37.76319, 48.62922. Külön veszteségi súlypont nem került azonosításra.",
-  "ua_operational_summary": "Az ukrán operatív források napi mintája alapján a dróntevékenységre utaló említések száma 0, a rakéta- vagy nagy hatótávolságú csapásokra utaló említéseké 0, míg a tüzérségi vagy egyéb csapásjellegű aktivitásra utaló jelzéseké 0 volt. A leggyakrabban előforduló helyszínjelöltek: Костянтинівка, Покровськ, Куп'янськ, Robotyne, Siversk. A napi operatív kép főként ezekből a forrásokból rajzolódott ki: generalstaffzsu, ukrainenow, deepstateua.",
+  "report_date": "2026-12-20",
+  "created_at": "2026-12-20T11:15:25.200092",
+  "article_count": 88,
+  "total_score": -306,
+  "conflict_index": -3.48,
+  "assessment": "erős eszkaláció",
+  "assessment_raw": "strong escalation",
+  "trajectory": "romló",
+  "outlook": "fokozott eszkalációs kockázat",
+  "commentary": "A mai összkép alapján a konfliktus médiás értékelése: erős eszkaláció. A hírek súlypontját továbbra is a katonai nyomás, a csapásmérések és a biztonsági kockázatok alakítják. A rövid távú pálya inkább romló irányba mutat. A külső fronthelyzeti adatok ezt részben operatív oldalról is alátámasztják. Az ukrán operatív források alapján a drón- és csapásjellegű aktivitás továbbra is meghatározó maradt.",
+  "top_escalation_signals": [
+    {
+      "title": "Russia hits Zaporizhzhia and Kharkiv as Ukraine targets Ryazan in drone attacks - Newswav",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMThHczJabDRyeXBSdk5QVmhkdjhCTW1KY3B5S2EtLTJkZndVY19jTzNlTTZUUGczR0pBbU4xcl9PQ2VwOU0yYUt2cDR6QW9SQ244MGxpTDd4c2hhbTBka1F0eTNxTEJkNzNMcnB6SlVOVWFDa0g5ejRlTFlSSThsUng2emNWQU9iM2JlTTRZczc2TUNTRzFiUTBBRWhhOFBrZE40YjFsX2RVUGVYa1lNdnpzZWk1QlU?oc=5",
+      "score": -13,
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Daily Bonik Barta",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNWRYY3FpQ0NWQmFac2t4emNHdnhvaVBGc2tZWWR2dU8xOE9PcERKdGFiUldmVUd6eUxjM3BVTWg3N3l0OWxxam84NHl1R09FQVBRVDJha2VmeVRONUtrZE9IZ0NfaVU?oc=5",
+      "score": -12,
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 - myMotherLode.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX21aOXdhSThqNXEtc0J5SGhOeXphTk0tVnpjdHQ3VVdJUmtTWkhHamo1Nk04SlgwVTY0UWZOMnNuVk9BQU44NjBoQ3FXY2RtNWVMejRqSkpYMUphNUNKYWJiYlJzTndRejFyMEtndHFHejdpT0hkb3VPa09NcFNyZWpUT0NpcndsRzFHeHZQSmxRYnEtckFEVy04MmRYSUczb2tiNm9kQmt4b2xtendRZVk0Tmh1ZFFmYnRZakdPY2x1b1FMTHFzQnBKMVZKQXVITlFrbl9YTGXSAd4BQVVfeXFMUFA0Q0pROGI4WkZnZ2g4SzBhWmtrbFFxcDZvMGYwRjgtLWhHZkM0T2tsQS1hckRldzBud2xVUFkwR0hsU1BxT0lJUTcwNGZGVkg5emluS01zeXotTWl5czBvazFCNzI3WFB0dGdUaUIwb3lhTjJzZzVNWnhiOTg4SFlHaWNYeE00ZnFyWVQ0WS1kZkNFWVZqdF9EN3BnX0NLdkFwNHpvMHlLQ2FVTXktZno3WDZ0SnVTMU40aW1teklMcC11UlJUc0pUS3NJZzM5X1NEYnBxQ2tHV2ZuVlFR?oc=5",
+      "score": -9,
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Ukraine strikes Kerch Bridge in Crimea again - www.eastkilbridetoday.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVFUeUQ0TV9Yc2JNejFDeW5BNTRYYk1iaDJSTmJMUFE4Si1DZzNNRWlmYno0TGVhYWlXX00wdlM1bW5vOFVGUndrQmJPX2VETTFEVkZvQUVCaHczcUdkZERLMnNEbVZBQnlPd25hZHVjdmZGYURkekoxSWFQaG9RMGk3M2dydlF1am4zWlN4ZGxlQlA4N0NXb042Zw?oc=5",
+      "score": -9,
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    }
+  ],
+  "top_diplomatic_signals": [
+    {
+      "title": "Abu Dhabi talks lead to largest Russia-Ukraine prisoner swap since start of war - Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWhnR0l6RVhpVGRjeUNOcERtdHpBaHpVTEdxWUhQY0l6cUl3dlVSMVc5enZ6LU4wZzF1TTh2Y25JZXhHX0xldGtzZF9UcEk1N2UzYTBYX293d092eklXeHF4SUQ4S2UxQVVpWlBNU1BjcklyM3NXS1dQR19MYmtDc29KNVhjZ3oyZ3pfdFp1SnlmUHJOYzdEUEx3ZzZGcXRTUWlxRjMtbWhBNjN5RnRmVUw2QktzXzDSAccBQVVfeXFMTlNFQ2lLMm5heHhJanJHRFBRNVZJUEk2b3YxVFkwc0dfaUdNczVnb2xqQ2MxcG9iVm5Rc0lQRkczM2pielBPZWIydExZOHpTaFVXUFRpMGExX1FkaUdFeGJ5RHgtT0ZvWWdvTjZEbTRNSmk1b0Q4VWVIMXpURFctVDhWQWRyTE9RWTctdGJhWkg5NkM3c1RvOU16N2xaSnVfWTF2WlhXWHU2Z2otVURGc3hkRXJYLS11Vkl3SXBNLV9NVFJQZjVXWQ?oc=5",
+      "score": 1,
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Vladimir Putin Makes Peace Statement as Europe Condemns Russia’s War - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdHNWSVdaSnhnS1otTFhfT1RBNEsyS3otRmoxa3UyOTIycDVsVUk5N1hTd0dXMHdWYTFWOFlUSVpGcEVJQjFScWhXaGN2bkNMaDQ3c0hQLXBrODZCeXhiclR0RHV1Zi12Q0F5OGw4eXRKb3ZqRjR2c2RkSTV1ckk5MmhDeTdiN3M?oc=5",
+      "score": 1,
+      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Russia Confirms Three Holiday Ceasefires in Ukraine - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xSVBkZUV4OEJEMnJBRHdhbGtLbDNTakk4U0ZGT1k3WE93cXlCa1pJWVd2bkxnTnFuT2J1RFlLSU5CcnIwYUdOMWhfczdYV1VDVXZhTlJIUkN4WmZwZHpheGVXdWdWYjB3UnVTSlVSZU8wTkU?oc=5",
+      "score": 1,
+      "source": "\"donbas ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    }
+  ],
+  "key_headlines": [
+    {
+      "title": "Russia hits Zaporizhzhia and Kharkiv as Ukraine targets Ryazan in drone attacks - Newswav",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMThHczJabDRyeXBSdk5QVmhkdjhCTW1KY3B5S2EtLTJkZndVY19jTzNlTTZUUGczR0pBbU4xcl9PQ2VwOU0yYUt2cDR6QW9SQ244MGxpTDd4c2hhbTBka1F0eTNxTEJkNzNMcnB6SlVOVWFDa0g5ejRlTFlSSThsUng2emNWQU9iM2JlTTRZczc2TUNTRzFiUTBBRWhhOFBrZE40YjFsX2RVUGVYa1lNdnpzZWk1QlU?oc=5",
+      "score": -13,
+      "source": "\"ceasefire talks ukraine russia -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Daily Bonik Barta",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNWRYY3FpQ0NWQmFac2t4emNHdnhvaVBGc2tZWWR2dU8xOE9PcERKdGFiUldmVUd6eUxjM3BVTWg3N3l0OWxxam84NHl1R09FQVBRVDJha2VmeVRONUtrZE9IZ0NfaVU?oc=5",
+      "score": -12,
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 - myMotherLode.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX21aOXdhSThqNXEtc0J5SGhOeXphTk0tVnpjdHQ3VVdJUmtTWkhHamo1Nk04SlgwVTY0UWZOMnNuVk9BQU44NjBoQ3FXY2RtNWVMejRqSkpYMUphNUNKYWJiYlJzTndRejFyMEtndHFHejdpT0hkb3VPa09NcFNyZWpUT0NpcndsRzFHeHZQSmxRYnEtckFEVy04MmRYSUczb2tiNm9kQmt4b2xtendRZVk0Tmh1ZFFmYnRZakdPY2x1b1FMTHFzQnBKMVZKQXVITlFrbl9YTGXSAd4BQVVfeXFMUFA0Q0pROGI4WkZnZ2g4SzBhWmtrbFFxcDZvMGYwRjgtLWhHZkM0T2tsQS1hckRldzBud2xVUFkwR0hsU1BxT0lJUTcwNGZGVkg5emluS01zeXotTWl5czBvazFCNzI3WFB0dGdUaUIwb3lhTjJzZzVNWnhiOTg4SFlHaWNYeE00ZnFyWVQ0WS1kZkNFWVZqdF9EN3BnX0NLdkFwNHpvMHlLQ2FVTXktZno3WDZ0SnVTMU40aW1teklMcC11UlJUc0pUS3NJZzM5X1NEYnBxQ2tHV2ZuVlFR?oc=5",
+      "score": -9,
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Ukraine strikes Kerch Bridge in Crimea again - www.eastkilbridetoday.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVFUeUQ0TV9Yc2JNejFDeW5BNTRYYk1iaDJSTmJMUFE4Si1DZzNNRWlmYno0TGVhYWlXX00wdlM1bW5vOFVGUndrQmJPX2VETTFEVkZvQUVCaHczcUdkZERLMnNEbVZBQnlPd25hZHVjdmZGYURkekoxSWFQaG9RMGk3M2dydlF1am4zWlN4ZGxlQlA4N0NXb042Zw?oc=5",
+      "score": -9,
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Russian missile attack on Kyiv kills 7, says mayor - Free Malaysia Today",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnYzVklvdXJXRjN4RS1ib09fZFRoWUktZEhhelI5M1I3cTNldmZYQmwwSm1ic1QtczlYSW83eEE1VTFFYWROXzM1Q2VrNHZqMjRNcUlkWjc4OUFUMkdXYUFtcG82VklNQzNZalRHZUpUYTUyWFVBY2d4QzBFcTJoYkRFZzRBWFZIRnRVZHMwd29WZ2MtNFZSd0hneGZ4VmJ5MlFDcmFud1lqWllVN2c?oc=5",
+      "score": -9,
+      "source": "\"russia ukraine war -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    },
+    {
+      "title": "Russian agent pair sentenced to 15 years in prison each for arson attacks on Ukrzaliznytsia facilities in Dnipropetrovsk Region - Ukranews",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMTdXcXBKLUwtOE5YUHlxQU5TcTF5Wm1VbUtWb1BBZjJ0SDMtUEx0bkNweG0tclprOVlJeHpvLTN4ekFVT2xWMW9RbmUwbGRlcHVpVDIteWtSa3BDMkpja0k4NFVleTVEelhMLVRFcmlta1A0MGxyLU9UV2RTOGU3OC12anRzLWc1UlZYVmVkZk9GUnB5NEpiR2NhMmkxSFNOelV1OWR0SDBQaWdfSGM3dXNMMGN3TC1wTVBaUUVIV0RnMFNuTERr0gHMAUFVX3lxTE94VlVoUGc0cm1qaEw0SmUzVDdHRjZyb0xoWG1LNGFDRU9HZDRfZ05YLUVyUmlqNURIOHlibGF5TFJpOWNLUXFhbVQzT1R6SWZaY1kwanl1RlFnWFczVXJ4WUNtRjVIM2dzUDRyaHl2TWw1RzRpX1F3UllGNEI5Q2Mwakt5OWRlOFJ0Q1hVcDJYVUxLWW1aOGgya2tyQjRUNndqZ1NDUkwzdmpLQ1pUZTZkU29oZWJkRkZCRElNaDJiR2xoX05JOWppUFVzaQ?oc=5",
+      "score": -9,
+      "source": "\"ukraine frontline -iran -israel -gaza -hamas -hezbollah -tehran -middle east when:7d\" - Google News"
+    }
+  ],
+  "external_operational_summary": "A külső fronthelyzeti becslés szerint az orosz ellenőrzés alatt álló terület nagysága megközelítőleg 117 140,29 km². Napi összevetésben a változás 6,01 km² volt, ami orosz területszerzés irányába mutat. Heti távlatban a változás 13,79 km², ami orosz területszerzés képet jelez. A napi térképi dinamika alapján a legfontosabb előretörési irány Robotyne térségében jelent meg. A dróntevékenység továbbra is jelentős, az elmúlt hét napban 0 UAV-eseményt rögzítettek.",
+  "external_change_summary": "A változásjelző réteg a 2026-12-19 és 2026-12-20 közötti elmozdulásokat mutatja. Az előretöréshez köthető fő súlypont koordinátája hozzávetőleg 36.16129, 47.77131. Külön veszteségi súlypont nem került azonosításra.",
+  "ua_operational_summary": "Az ukrán operatív források napi mintája alapján a dróntevékenységre utaló említések száma 0, a rakéta- vagy nagy hatótávolságú csapásokra utaló említéseké 0, míg a tüzérségi vagy egyéb csapásjellegű aktivitásra utaló jelzéseké 0 volt. A leggyakrabban előforduló helyszínjelöltek: Kurakhove, Куп'янськ, Kupiansk, Kherson, Торецьк. A napi operatív kép főként ezekből a forrásokból rajzolódott ki: generalstaffzsu, ukrainenow, deepstateua.",
   "ua_operational_items": [
     {
-      "title": "❗️ 🤬 За п’ять днів росія вісім разів атакувала об’єкти «Нафтогазу» Два дні поспіль під ударами була Харківщина, раніше -",
-      "link": "https://t.me/UkraineNow/86074",
+      "title": "У Запоріжжі внаслідок російських авіаударів загинули троє людей, ще 20 - постраждали ▪️ У Харкові внаслідок російської а",
+      "link": "https://t.me/UkraineNow/86086",
       "source": "ukrainenow",
       "score": 0
     },
     {
-      "title": "🔥 💪🏻 Наші працюють: на військовому аеродромі в Краснодарському краї рф пожежа На аеродромі «Приморсько-Ахтарськ» на тери",
-      "link": "https://t.me/UkraineNow/86073",
+      "title": "окупаційна влада Криму звітує про понад 200 дронів і ракеті, які летіли атакувати Керченський міст Наразі незаконна спор",
+      "link": "https://t.me/UkraineNow/86084",
       "source": "ukrainenow",
       "score": 0
     },
     {
-      "title": "Дрони атакували три комерційні судна у територіальних водах Румунії Є постраждалі.",
-      "link": "https://t.me/UkraineNow/86072",
-      "source": "ukrainenow",
+      "title": "Оперативна інформація станом на 08:00 20.12.2026 щодо відбиття російського вторгнення Слава Україні!",
+      "link": "https://t.me/GeneralStaffZSU/43239",
+      "source": "generalstaffzsu",
       "score": 0
     },
     {
-      "title": "💥 У Криму вночі пролунала серія вибухів у районі мосту За інформацією «Кримський вітер», місцеві мешканці чули вибухи в",
-      "link": "https://t.me/UkraineNow/86071",
-      "source": "ukrainenow",
+      "title": "Загальні бойові втрати противника від початку повномасштабного вторгнення станом на 20 грудня 2026 року Особовий склад:",
+      "link": "https://t.me/GeneralStaffZSU/43238",
+      "source": "generalstaffzsu",
       "score": 0
     },
     {
-      "title": "💥 🔥 Дрони вночі атакували Ростов-на-Дону: пишуть, що під удар потрапив авіазавод Дим піднімається з території, на якій р",
-      "link": "https://t.me/UkraineNow/86070",
-      "source": "ukrainenow",
+      "title": "🪖 🇺🇦 Deep State Digest: 19 грудня ✈️ Нідерланди планують долучитися до ремонту українських F-16 із весни 2027 року через",
+      "link": "https://t.me/DeepStateUA/24278",
+      "source": "deepstateua",
       "score": 0
     }
   ]
